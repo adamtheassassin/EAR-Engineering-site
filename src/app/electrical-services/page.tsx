@@ -43,7 +43,7 @@ export default function ElectricalServicesPage() {
     const localBusinessSchema = {
         "@context": "https://schema.org",
         "@type": "Electrician",
-        "name": "EAR Engineering",
+        "name": "EAR Electrical Engineering Electrician Somerset West",
         "telephone": "021 855 4462",
         "address": {
             "@type": "PostalAddress",

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "Electrician",
-  "name": "EAR Engineering",
+  "name": "EAR Electrical Engineering Electrician Somerset West",
   "image": "https://earengineering.co.za/logo.png",
   "url": "https://earengineering.co.za",
   "telephone": "021 855 4462",

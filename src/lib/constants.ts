@@ -7,7 +7,7 @@ export function getWhatsAppLink(service?: string): string {
 }
 
 export const CONTACT = {
-    name: "EAR Engineering",
+    name: "EAR Electrical Engineering Electrician Somerset West",
     phone: "021 855 4462",
     phoneLink: "tel:0218554462",
     whatsappLink: getWhatsAppLink(),

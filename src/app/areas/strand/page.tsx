@@ -45,7 +45,7 @@ export default function StrandAreaPage() {
     const localBusinessSchema = {
         "@context": "https://schema.org",
         "@type": "ElectricalContractor",
-        "name": "EAR Engineering",
+        "name": "EAR Electrical Engineering Electrician Somerset West",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "60 Abelia St, Somerset West",

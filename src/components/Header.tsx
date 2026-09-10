@@ -48,7 +48,7 @@ export default function Header({ onOpenModal, mobileCtaText, mobileCtaIcon }: He
                     <a href="/" className="flex items-center">
                         <img
                             src="/EAR Engineering Menu Logo.png"
-                            alt="EAR Engineering"
+                            alt="EAR Electrical Engineering Electrician Somerset West"
                             className="h-14 md:h-18 w-auto object-contain"
                         />
                     </a>
