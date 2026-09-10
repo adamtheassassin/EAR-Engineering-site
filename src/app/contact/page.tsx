@@ -70,7 +70,7 @@ export default function ContactPage() {
     return (
         <>
             <title>Contact Us | EAR Engineering</title>
-            <meta name="description" content={`Get in touch with EAR Engineering. ${CONTACT.hours.mon_fri}`} />
+            <meta name="description" content={`Get in touch with EAR Electrical Engineering. ${CONTACT.hours.all}`} />
             <link rel="canonical" href="https://earengineering.co.za/contact" />
 
             <Header onOpenModal={() => setIsModalOpen(true)} />
@@ -149,12 +149,15 @@ export default function ContactPage() {
                                         <div className="bg-[#e6f0f9] p-4 rounded-xl flex-shrink-0 text-[#015CAB]">
                                             <FaClock className="w-6 h-6" />
                                         </div>
-                                        <div>
-                                            <h3 className="font-bold text-gray-900 text-lg mb-1">Business Hours</h3>
-                                            <div className="text-gray-600 font-medium text-lg leading-snug space-y-1">
-                                                <p>{CONTACT.hours.mon_fri}</p>
-                                                <p>{CONTACT.hours.sun}</p>
-                                                <p className="text-gray-400">{CONTACT.hours.sat}</p>
+                                        <div className="flex-1">
+                                            <h3 className="font-bold text-gray-900 text-lg mb-2">Opening Hours</h3>
+                                            <div className="space-y-1.5 text-sm text-gray-600 font-medium">
+                                                {CONTACT.hours.schedule.map((item) => (
+                                                    <div key={item.day} className="flex justify-between items-center py-1 border-b border-gray-100 last:border-0">
+                                                        <span className="font-semibold text-gray-800">{item.day}</span>
+                                                        <span className="text-[#015CAB] font-semibold">{item.hours}</span>
+                                                    </div>
+                                                ))}
                                             </div>
                                         </div>
                                     </div>

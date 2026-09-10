@@ -72,19 +72,17 @@ export default function Footer() {
                 </div>
 
                 <div className="md:col-span-3">
-                    <h4 className="text-[#015CAB] font-bold mb-6 text-lg tracking-wide uppercase">Business Hours</h4>
-                    <ul className="space-y-4 text-sm font-medium">
-                        <li className="flex items-start gap-3">
-                            <div className="bg-cyan-50 p-2 rounded-lg flex-shrink-0">
-                                <Clock className="w-4 h-4 text-[#015CAB]" />
-                            </div>
-                            <div className="space-y-2 text-gray-600">
-                                <div>{CONTACT.hours.mon_fri}</div>
-                                <div>{CONTACT.hours.sun}</div>
-                                <div className="text-gray-500">{CONTACT.hours.sat}</div>
-                            </div>
-                        </li>
-                    </ul>
+                    <h4 className="text-[#015CAB] font-bold mb-6 text-lg tracking-wide uppercase">Opening Hours</h4>
+                    <div className="space-y-3 text-sm font-medium">
+                        <div className="space-y-1.5 text-xs text-gray-600">
+                            {CONTACT.hours.schedule.map((item) => (
+                                <div key={item.day} className="flex justify-between items-center py-1 border-b border-gray-100/70 last:border-0">
+                                    <span className="font-semibold text-gray-700">{item.day}</span>
+                                    <span className="text-gray-500 font-medium">{item.hours}</span>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
                 </div>
             </div>
 

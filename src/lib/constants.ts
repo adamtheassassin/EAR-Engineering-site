@@ -14,8 +14,18 @@ export const CONTACT = {
     email: "info@earengineering.co.za",
     address: "60 Abelia St, Somerset West, Cape Town, 7130",
     hours: {
-        mon_fri: "Mon–Fri: 08:00 – 17:00",
-        sat: "Sat: Closed",
-        sun: "Sun: 08:00 – 13:00"
+        display: "Open 24 hours",
+        schedule: [
+            { day: "Monday", hours: "Open 24 hours" },
+            { day: "Tuesday", hours: "Open 24 hours" },
+            { day: "Wednesday", hours: "Open 24 hours" },
+            { day: "Thursday", hours: "Open 24 hours" },
+            { day: "Friday", hours: "Open 24 hours" },
+            { day: "Saturday", hours: "Open 24 hours" },
+            { day: "Sunday", hours: "Open 24 hours" }
+        ],
+        mon_fri: "Monday – Friday: Open 24 hours",
+        weekend: "Saturday – Sunday: Open 24 hours",
+        all: "Monday – Sunday: Open 24 hours"
     }
 };
