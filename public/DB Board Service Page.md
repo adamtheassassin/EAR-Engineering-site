@@ -227,7 +227,7 @@ LocalBusiness Schema
 @type: ElectricalContractor
 name: EAR Engineering
 address: Abelia St, Heldervue, Cape Town, 7130
-telephone: 021 855 4462
+telephone: 076 973 7329
 currenciesAccepted: ZAR
 areaServed: Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Grabouw, Cape Town
 hasOfferCatalog: DB Board Repairs, DB Board Upgrades, DB Board Replacements, Surge Protection Installation

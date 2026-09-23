@@ -30,7 +30,7 @@ const localBusinessSchema = {
   "name": "EAR Electrical Engineering Electrician Somerset West",
   "image": "https://earengineering.co.za/logo.png",
   "url": "https://earengineering.co.za",
-  "telephone": "021 855 4462",
+  "telephone": "076 973 7329",
   "email": "info@earengineering.co.za",
   "address": {
     "@type": "PostalAddress",

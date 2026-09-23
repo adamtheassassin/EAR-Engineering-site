@@ -48,7 +48,7 @@ export default function ACRepairPage() {
         "@context": "https://schema.org",
         "@type": "HVACBusiness",
         "name": "EAR Electrical Engineering Electrician Somerset West",
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "60 Abelia St, Somerset West",
@@ -91,7 +91,7 @@ export default function ACRepairPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>AC Repair Somerset West, Strand & Stellenbosch | Aircon Repairs & Servicing Near Me | EAR Engineering</title>
-            <meta name="description" content="Aircon not cooling, leaking or making a noise? EAR Engineering repairs and services air conditioners across Somerset West, Strand, Stellenbosch and the Helderberg. Call 021 855 4462." />
+            <meta name="description" content="Aircon not cooling, leaking or making a noise? EAR Engineering repairs and services air conditioners across Somerset West, Strand, Stellenbosch and the Helderberg. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/ac-repair" />
 
             <Header
@@ -310,7 +310,7 @@ export default function ACRepairPage() {
                             </table>
                         </div>
                         <div className="mt-8 text-center text-lg text-gray-600 font-medium">
-                            If your unit is doing any of these, call us on <a href="tel:0218554462" className="text-[#015CAB] font-bold underline">021 855 4462</a>. The sooner we look at it, the less it usually costs to put right.
+                            If your unit is doing any of these, call us on <a href="tel:0769737329" className="text-[#015CAB] font-bold underline">076 973 7329</a>. The sooner we look at it, the less it usually costs to put right.
                         </div>
                     </div>
                 </section>

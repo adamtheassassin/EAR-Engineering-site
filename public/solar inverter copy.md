@@ -5,7 +5,7 @@ The inverter is the core of any solar power system. It takes the direct current 
 
 EAR Engineering supplies and installs solar inverters for new solar systems, and carries out inverter replacements and upgrades on existing installations across Somerset West, Stellenbosch and the Helderberg. We are brand-neutral and recommend the inverter that suits your system, your load requirements and your budget.
 
-Call EAR Engineering: 021 855 4462
+Call EAR Engineering: 076 973 7329
 
 When Do You Need a New or Replacement Inverter?
 There are two main situations where inverter installation becomes relevant. The first is a new solar installation where an inverter is being specified and fitted as part of the complete system. The second is an existing installation where the original inverter has failed, is underperforming, or needs to be upgraded to accommodate changes to the system such as the addition of battery storage.
@@ -114,12 +114,12 @@ What areas do you cover?
 We cover Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Grabouw and Cape Town. Our base is in Somerset West so response times across the Helderberg are especially fast.
 
 How do I get a quote?
-Call us on 021 855 4462 or send us a message. A more accurate quote can be given once we have assessed your system and confirmed the right inverter for your setup.
+Call us on 076 973 7329 or send us a message. A more accurate quote can be given once we have assessed your system and confirmed the right inverter for your setup.
 
 Get in Touch
 Whether you are fitting an inverter as part of a new solar system or replacing a unit that is no longer performing, EAR Engineering can assess your setup and recommend the right solution. We install, commission and certify inverters for residential and commercial clients across Somerset West, Stellenbosch and the Helderberg.
 
-Call EAR Engineering: 021 855 4462
+Call EAR Engineering: 076 973 7329
 Based in Somerset West | Serving the Helderberg, Boland and greater Western Cape
 1-Hour Callbacks during business hours. Call for immediate emergencies.
 
@@ -150,7 +150,7 @@ Schema
 @type: ElectricalContractor
 name: EAR Engineering
 address: Abelia St, Heldervue, Cape Town, 7130
-telephone: 021 855 4462
+telephone: 076 973 7329
 currenciesAccepted: ZAR
 areaServed: Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Grabouw, Cape Town
 hasOfferCatalog: Solar Inverter Installation, Hybrid Inverter Installation, Grid-Tied Inverter Installation, Inverter Replacement

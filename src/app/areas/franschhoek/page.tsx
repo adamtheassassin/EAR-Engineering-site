@@ -30,7 +30,7 @@ export default function FranschhoekAreaPage() {
 
     const franschhoekFaqs = [
         { q: "Do you really cover Franschhoek?", a: "Yes. Our office is at 60 Abelia St, Somerset West, Cape Town, 7130, and we travel out to the Franschhoek valley regularly for homes, wine farms, estates and hospitality clients. We are a Helderberg team that knows the Winelands well, not a national company sending someone from far away." },
-        { q: "How quickly can you get to Franschhoek for a fault?", a: "Franschhoek is around forty minutes from our base, so we plan visits in advance where we can. For urgent faults, call us on 021 855 4462 and we will get someone out to you as soon as we can." },
+        { q: "How quickly can you get to Franschhoek for a fault?", a: "Franschhoek is around forty minutes from our base, so we plan visits in advance where we can. For urgent faults, call us on 076 973 7329 and we will get someone out to you as soon as we can." },
         { q: "We run a guesthouse and cannot have the power tripping mid-stay. Can you help?", a: "Yes. We do a lot of work for guesthouses, hotels and restaurants in Franschhoek. We upgrade boards that are struggling under the load, fit surge protection, and install generators or solar with battery backup so your guests never notice when the grid goes down." },
         { q: "My home in the valley is an older Cape Dutch property. Is the wiring a worry?", a: "Often, yes. Many of the older homes around the village still run on wiring that was never built for the demands of a modern household. We inspect the whole installation, tell you honestly what is safe, and handle rewiring or upgrades in a way that respects an older building." },
         { q: "Do you do work on wine farms and estates around Franschhoek?", a: "Yes. We handle cellar electrics, pumps, three-phase supply, outbuildings and cottages on the farms and estates in the valley. We understand that harvest cannot wait, so we plan the work around your season." },
@@ -38,7 +38,7 @@ export default function FranschhoekAreaPage() {
         { q: "Do you install solar in Franschhoek?", a: "Yes. The valley gets strong sun for most of the year, so solar works very well here. We install solar with battery backup for homes, guesthouses, restaurants and wine farms, which keeps your power steady and your bills down. A site visit lets us recommend the right system." },
         { q: "Can you install air conditioning in my Franschhoek home or business?", a: "Yes. We fit quiet, efficient units for guest rooms and restaurants, climate control for tasting rooms, and split units for homes across the valley. We are not tied to one brand, so we recommend what suits the space and the budget." },
         { q: "What parts of Franschhoek do you cover?", a: "We cover the whole valley, including Franschhoek village and Main Road, Huguenot, Groendal, La Motte, Wemmershoek, Dieu Donne, Pearl Valley, and the wine farms toward Boschendal and the Berg River." },
-        { q: "How do I get a quote for electrical work in Franschhoek?", a: "Call us on 021 855 4462 or send us a message. We will arrange a visit to your property and give you a clear price once we have seen what the job needs." }
+        { q: "How do I get a quote for electrical work in Franschhoek?", a: "Call us on 076 973 7329 or send us a message. We will arrange a visit to your property and give you a clear price once we have seen what the job needs." }
     ];
 
     const localBusinessSchema = {
@@ -53,7 +53,7 @@ export default function FranschhoekAreaPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "url": "https://earengineering.co.za",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Franschhoek", "Huguenot", "Groendal", "La Motte", "Wemmershoek", "Dieu Donne", "Pearl Valley", "Boschendal"],
@@ -90,7 +90,7 @@ export default function FranschhoekAreaPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>Electrical, Solar & Aircon Services in Franschhoek | EAR Engineering</title>
-            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Franschhoek and the Winelands, for homes, wine farms, estates and hospitality. Call 021 855 4462." />
+            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Franschhoek and the Winelands, for homes, wine farms, estates and hospitality. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/areas/franschhoek" />
 
             <Header

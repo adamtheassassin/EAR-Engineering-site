@@ -35,7 +35,7 @@ export default function SolarOffGridPage() {
         { q: "Can an off-grid system power everything in my home or farm?", a: "Yes, with the right system size. Off-grid systems can power anything a grid connection can power, including high-demand appliances, agricultural equipment and irrigation pumps, as long as the system is designed with that load in mind. The key is accurate load assessment at the start of the design process." },
         { q: "How long do off-grid batteries last?", a: "Battery lifespan depends on the technology used and how heavily the batteries are cycled. For an off-grid system that cycles the batteries daily, most quality lithium battery systems are rated for several thousand cycles, which typically translates to eight to fifteen years of useful life before capacity drops significantly." },
         { q: "Is an off-grid solar installation certified?", a: "Yes. All electrical work in our off-grid installations is carried out by registered electricians and a Certificate of Compliance is issued on completion. This applies regardless of whether the property has a municipal grid connection." },
-        { q: "How do I get started?", a: "Call us on 021 855 4462 or send us a message. Off-grid projects require more detailed planning than standard solar installations, so the first step is a conversation about your property, your energy needs and your goals. From there we can assess whether off-grid is the right solution and what a site visit would involve." }
+        { q: "How do I get started?", a: "Call us on 076 973 7329 or send us a message. Off-grid projects require more detailed planning than standard solar installations, so the first step is a conversation about your property, your energy needs and your goals. From there we can assess whether off-grid is the right solution and what a site visit would involve." }
     ];
 
     const localBusinessSchema = {
@@ -50,7 +50,7 @@ export default function SolarOffGridPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Durbanville", "Franschhoek", "Paarl", "Somerset West", "Stellenbosch", "Western Cape"],
         "hasOfferCatalog": {
@@ -84,7 +84,7 @@ export default function SolarOffGridPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>Off-Grid Solar Power Solutions Western Cape | EAR Engineering</title>
-            <meta name="description" content="EAR Engineering designs and installs off-grid solar systems for farms, smallholdings and remote properties across the Western Cape. Call 021 855 4462." />
+            <meta name="description" content="EAR Engineering designs and installs off-grid solar systems for farms, smallholdings and remote properties across the Western Cape. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/off-grid-solar" />
 
             <Header

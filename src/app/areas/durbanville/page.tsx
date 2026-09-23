@@ -30,7 +30,7 @@ export default function DurbanvilleAreaPage() {
 
     const durbanvilleFaqs = [
         { q: "Do you really cover Durbanville?", a: "Yes. Our office is at 60 Abelia St, Somerset West, Cape Town, 7130, and we regularly take on work in Durbanville and the northern suburbs for homes, estates and businesses. We are a registered Cape Town team, not a national company sending someone from far away." },
-        { q: "How quickly can you get to Durbanville for a fault?", a: "Durbanville is around forty minutes from our base, so we book visits in advance where we can. For urgent faults, call us on 021 855 4462 and we will arrange to get someone out to you as soon as possible." },
+        { q: "How quickly can you get to Durbanville for a fault?", a: "Durbanville is around forty minutes from our base, so we book visits in advance where we can. For urgent faults, call us on 076 973 7329 and we will arrange to get someone out to you as soon as possible." },
         { q: "My DB board keeps tripping since load shedding started. What should I do?", a: "This is very common in Durbanville. The surges that hit when the power comes back on wear out older boards and their breakers. Call us and we will come out, check the board, and tell you whether a repair, an upgrade, or surge protection is the right fix." },
         { q: "I am selling my home in Durbanville and need a COC. How long does it take?", a: "If the wiring is already sound, we can often issue the COC on the same visit. If repairs are needed first, the time depends on the work. Call us early in your sale so we have room to sort things out before transfer." },
         { q: "Do you work in the lifestyle estates around Durbanville?", a: "Yes. We work in estates including Graanendal, Clara Anna Fontein and the developments around Sonstraal and Vierlanden. We are used to the access and compliance requirements that most estates set for contractors." },
@@ -38,7 +38,7 @@ export default function DurbanvilleAreaPage() {
         { q: "Can you install air conditioning in my Durbanville home or business?", a: "Yes. The northern suburbs get hot, dry summers well away from the sea breeze. We fit split units and inverter aircons for homes, offices and shops, sized to cool the space without pushing your bill up. We recommend the unit that suits you." },
         { q: "Do you do commercial electrical work in Durbanville?", a: "Yes. We handle electrical work for offices, shops and commercial premises around the Durbanville town centre and the surrounding business areas, including maintenance, generators and COCs." },
         { q: "What parts of Durbanville do you cover?", a: "We cover all of Durbanville, including Durbanville Central, Sonstraal and Sonstraal Heights, Vierlanden, Eversdal, Kenridge, Pinehurst, Aurora, the lifestyle estates, and the wine farms up in the Tygerberg hills." },
-        { q: "How do I get a quote for electrical work in Durbanville?", a: "Call us on 021 855 4462 or send us a message. We will arrange a visit to your property and give you a clear price once we have seen what the job needs." }
+        { q: "How do I get a quote for electrical work in Durbanville?", a: "Call us on 076 973 7329 or send us a message. We will arrange a visit to your property and give you a clear price once we have seen what the job needs." }
     ];
 
     const localBusinessSchema = {
@@ -53,7 +53,7 @@ export default function DurbanvilleAreaPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "url": "https://earengineering.co.za",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Durbanville", "Sonstraal", "Vierlanden", "Eversdal", "Kenridge", "Pinehurst", "Aurora", "Graanendal"],
@@ -90,7 +90,7 @@ export default function DurbanvilleAreaPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>Electrical, Solar & Aircon Services in Durbanville | EAR Engineering</title>
-            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Durbanville and the northern suburbs, for homes, estates and businesses. Call 021 855 4462." />
+            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Durbanville and the northern suburbs, for homes, estates and businesses. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/areas/durbanville" />
 
             <Header

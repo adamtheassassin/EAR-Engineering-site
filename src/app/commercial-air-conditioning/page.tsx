@@ -51,7 +51,7 @@ export default function CommercialACPage() {
         "@context": "https://schema.org",
         "@type": "HVACBusiness",
         "name": "EAR Electrical Engineering Electrician Somerset West",
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "60 Abelia St, Somerset West",
@@ -94,7 +94,7 @@ export default function CommercialACPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>Commercial Air Conditioning Somerset West & Stellenbosch | Office, Retail & Estate Aircon | EAR Engineering</title>
-            <meta name="description" content="EAR Engineering installs, services and maintains commercial air conditioning for offices, retail, guesthouses and estates across Somerset West, Stellenbosch and the Helderberg. Call 021 855 4462." />
+            <meta name="description" content="EAR Engineering installs, services and maintains commercial air conditioning for offices, retail, guesthouses and estates across Somerset West, Stellenbosch and the Helderberg. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/commercial-air-conditioning" />
 
             <Header

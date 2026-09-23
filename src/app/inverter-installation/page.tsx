@@ -34,7 +34,7 @@ export default function SolarInverterInstallationPage() {
         { q: "My inverter is showing an error code. What should I do?", a: "Note down the error code and call us. Most inverter manufacturers use specific codes that point to a defined fault type. Some can be resolved with a reset, others indicate a hardware fault that needs attention. Do not ignore persistent error codes as they can indicate a developing problem that will worsen if left." },
         { q: "Do you work on inverters from other brands?", a: "We work with most of the commonly used inverter brands in South Africa. If you are not sure whether we work with your brand, call us and we will confirm. For very old or obscure models, parts availability can sometimes be a limiting factor, in which case we will discuss replacement options with you." },
         { q: "What areas do you cover?", a: "We cover Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Durbanville and Cape Town. Our base is in Somerset West so response times across the Helderberg are especially fast." },
-        { q: "How do I get a quote?", a: "Call us on 021 855 4462 or send us a message. A more accurate quote can be given once we have assessed your system and confirmed the right inverter for your setup." }
+        { q: "How do I get a quote?", a: "Call us on 076 973 7329 or send us a message. A more accurate quote can be given once we have assessed your system and confirmed the right inverter for your setup." }
     ];
 
     const localBusinessSchema = {
@@ -49,7 +49,7 @@ export default function SolarInverterInstallationPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Somerset West", "Strand", "Gordon's Bay", "Stellenbosch", "Franschhoek", "Paarl", "Durbanville", "Cape Town"],
         "hasOfferCatalog": {

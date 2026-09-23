@@ -31,7 +31,7 @@ export default function GordonsBayAreaPage() {
 
     const gordonsBayFaqs = [
         { q: "Are you actually close to Gordon's Bay?", a: "Yes. Our office is at 60 Abelia St, Somerset West, Cape Town, 7130, which is a short drive from Gordon's Bay. We are a local Helderberg team, so Gordon's Bay is one of the areas we cover all the time. We are not a national company sending someone from far away." },
-        { q: "How quickly can you get to an electrical fault in Gordon's Bay?", a: "We are only a few minutes up the road in Somerset West, so we can usually get to Gordon's Bay quickly. For urgent faults, call us on 021 855 4462 and we will come out as soon as we can. When our schedule allows, we attend emergencies on the same day." },
+        { q: "How quickly can you get to an electrical fault in Gordon's Bay?", a: "We are only a few minutes up the road in Somerset West, so we can usually get to Gordon's Bay quickly. For urgent faults, call us on 076 973 7329 and we will come out as soon as we can. When our schedule allows, we attend emergencies on the same day." },
         { q: "My home is close to the sea and the wiring keeps failing. What is going on?", a: "This is one of the most common problems we see in Gordon's Bay. The salty sea air slowly eats away at plugs, outdoor fittings, distribution boards and aircon units, especially the homes higher up that catch the wind off the water. We fit parts that stand up better to the sea air and check the areas that take the most strain." },
         { q: "My house is up on the mountainside and tricky to work on. Is that a problem?", a: "Not at all. A lot of Gordon's Bay homes sit on steep slopes with split levels and outdoor runs that need a bit of care. We work on these properties often and know how to handle the access and the longer cable runs that come with them." },
         { q: "My DB board keeps tripping since load shedding started. What should I do?", a: "Many Gordon's Bay homes have this issue. The surges that hit when the power comes back on wear out older boards and their breakers. Call us and we will come out, check the board, and tell you whether a repair, an upgrade, or surge protection is the right fix." },
@@ -54,7 +54,7 @@ export default function GordonsBayAreaPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "url": "https://earengineering.co.za",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Gordon's Bay", "Harbour Island", "Gordon's Bay Country Estate", "Mountainside", "Sunny Cove", "Sea View", "Temperance Town", "Bikini Beach"],
@@ -91,7 +91,7 @@ export default function GordonsBayAreaPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>Electrical, Solar & Aircon Services in Gordon&apos;s Bay | EAR Engineering</title>
-            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Gordon's Bay and the Helderberg. Based nearby in Somerset West. Call 021 855 4462." />
+            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Gordon's Bay and the Helderberg. Based nearby in Somerset West. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/areas/gordons-bay" />
 
             <Header

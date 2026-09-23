@@ -8,8 +8,8 @@ export function getWhatsAppLink(service?: string): string {
 
 export const CONTACT = {
     name: "EAR Electrical Engineering Electrician Somerset West",
-    phone: "021 855 4462",
-    phoneLink: "tel:0218554462",
+    phone: "076 973 7329",
+    phoneLink: "tel:0769737329",
     whatsappLink: getWhatsAppLink(),
     email: "info@earengineering.co.za",
     address: "60 Abelia St, Somerset West, Cape Town, 7130",

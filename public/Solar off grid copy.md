@@ -7,7 +7,7 @@ Even for properties that could connect to the grid, there is a growing number of
 
 EAR Engineering designs and installs off-grid solar power systems for farms, smallholdings, rural residential properties and remote commercial sites across the Western Cape, with a particular focus on properties in and around the Helderberg, Boland, Overberg and beyond.
 
-Call EAR Engineering: 021 855 4462
+Call EAR Engineering: 076 973 7329
 
 Who Off-Grid Solar Is Right For
 Off-grid solar suits a specific set of circumstances. Understanding whether it is the right solution for your property starts with an honest look at what you need and what the alternatives cost.
@@ -138,14 +138,14 @@ Is an off-grid solar installation certified?
 Yes. All electrical work in our off-grid installations is carried out by registered electricians and a Certificate of Compliance is issued on completion. This applies regardless of whether the property has a municipal grid connection.
 
 How do I get started?
-Call us on 021 855 4462 or send us a message. Off-grid projects require more detailed planning than standard solar installations, so the first step is a conversation about your property, your energy needs and your goals. From there we can assess whether off-grid is the right solution and what a site visit would involve.
+Call us on 076 973 7329 or send us a message. Off-grid projects require more detailed planning than standard solar installations, so the first step is a conversation about your property, your energy needs and your goals. From there we can assess whether off-grid is the right solution and what a site visit would involve.
 
 Get in Touch
 Off-grid solar is a significant investment and the right system design makes all the difference to whether it delivers what you need reliably over the long term. EAR Engineering brings six years of solar installation experience and a thorough design process to every off-grid project we take on across the Western Cape.
 
 Call us to discuss your property and we will give you an honest assessment of what an off-grid system would involve and whether it is the right solution for you.
 
-Call EAR Engineering: 021 855 4462
+Call EAR Engineering: 076 973 7329
 Based in Somerset West | Serving the Helderberg, Boland, Overberg and greater Western Cape
 1-Hour Callbacks during business hours. Call for immediate emergencies.
 
@@ -155,7 +155,7 @@ Page Title
 Off-Grid Solar Power Solutions Western Cape | EAR Engineering
 
 Meta Description
-EAR Engineering designs and installs off-grid solar systems for farms, smallholdings and remote properties across the Western Cape. Call 021 855 4462.
+EAR Engineering designs and installs off-grid solar systems for farms, smallholdings and remote properties across the Western Cape. Call 076 973 7329.
 
 H1
 Off-Grid Solar Power Solutions in the Western Cape
@@ -176,7 +176,7 @@ Schema
 @type: ElectricalContractor
 name: EAR Engineering
 address: Abelia St, Heldervue, Cape Town, 7130
-telephone: 021 855 4462
+telephone: 076 973 7329
 currenciesAccepted: ZAR
 areaServed: Grabouw, Franschhoek, Paarl, Somerset West, Stellenbosch, Western Cape
 hasOfferCatalog: Off-Grid Solar Installation, Off-Grid System Design, Agricultural Solar, Remote Property Solar

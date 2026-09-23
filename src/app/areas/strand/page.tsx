@@ -31,7 +31,7 @@ export default function StrandAreaPage() {
 
     const strandFaqs = [
         { q: "Are you actually close to Strand?", a: "Yes. Our office is at 60 Abelia St, Somerset West, Cape Town, 7130, which is right next door to Strand. We are a local team that lives and works in the Helderberg, so Strand is one of the areas we get to most often. We are not a national company sending someone from far away." },
-        { q: "How quickly can you get to an electrical fault in Strand?", a: "Because we are only a few minutes from Strand, we can usually get to you fast. For urgent faults, call us on 021 855 4462 and we will come out as soon as we can. When our schedule allows, we attend emergencies on the same day." },
+        { q: "How quickly can you get to an electrical fault in Strand?", a: "Because we are only a few minutes from Strand, we can usually get to you fast. For urgent faults, call us on 076 973 7329 and we will come out as soon as we can. When our schedule allows, we attend emergencies on the same day." },
         { q: "My place is near the beach and things keep rusting and failing. Can you help?", a: "Yes, and this is one of the most common things we see in Strand. The salty sea air wears down electrical fittings, plugs, distribution boards and outdoor units faster than it does inland. We fit corrosion-resistant parts where it makes sense and check the spots that take the most punishment from the sea air." },
         { q: "My DB board keeps tripping since load shedding started. What should I do?", a: "Lots of homes in Strand have this problem. The power surges that hit when the grid switches back on put real strain on older boards and wear out the breakers. Give us a call and we will come out, look at the board, and tell you whether a repair, an upgrade, or surge protection is the right fix for your home." },
         { q: "I am selling my flat in Strand and need a COC. How long does it take?", a: "If the wiring is already in good shape, we can often issue the COC on the same visit. If something needs fixing first, the time depends on the work involved. Call us early in your sale so we have room to sort out any issues before your transfer date." },
@@ -39,7 +39,7 @@ export default function StrandAreaPage() {
         { q: "Can you install air conditioning in my Strand home or business?", a: "Yes. We supply and install split units and inverter air conditioners for homes, offices and shops across Strand. We are not tied to one brand, so we recommend the unit that actually suits your space and your budget." },
         { q: "Do you work on holiday flats and rental units in Strand?", a: "Yes. The Strand beachfront has a lot of holiday flats and rentals, and we handle plenty of work in these. We do fault finding, repairs, COCs for rentals and full installs, and we are happy to work in with building managers and body corporates." },
         { q: "What parts of Strand do you cover?", a: "We cover all of Strand, including the beachfront, Greenways, Rusthof, Broadlands, Onverwacht, Van Ryneveld, Strand North and Strand South, and the areas around Strand Halt, among others." },
-        { q: "How do I get a quote for electrical work in Strand?", a: "Call us on 021 855 4462 or send us a message. We will set up a visit to your property and give you a clear price once we have seen what the job needs." }
+        { q: "How do I get a quote for electrical work in Strand?", a: "Call us on 076 973 7329 or send us a message. We will set up a visit to your property and give you a clear price once we have seen what the job needs." }
     ];
 
     const localBusinessSchema = {
@@ -54,7 +54,7 @@ export default function StrandAreaPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "url": "https://earengineering.co.za",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Strand", "Greenways", "Rusthof", "Broadlands", "Onverwacht", "Van Ryneveld", "Strand North", "Strand South"],
@@ -91,7 +91,7 @@ export default function StrandAreaPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>Electrical, Solar & Aircon Services in Strand | EAR Engineering</title>
-            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Strand and the Helderberg. Based minutes away in Somerset West. Call 021 855 4462." />
+            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Strand and the Helderberg. Based minutes away in Somerset West. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/areas/strand" />
 
             <Header

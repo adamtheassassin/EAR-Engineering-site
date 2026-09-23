@@ -44,7 +44,7 @@ export default function ElectricalServicesPage() {
         "@context": "https://schema.org",
         "@type": "Electrician",
         "name": "EAR Electrical Engineering Electrician Somerset West",
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "60 Abelia St, Somerset West",

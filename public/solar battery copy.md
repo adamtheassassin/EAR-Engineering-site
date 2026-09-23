@@ -7,7 +7,7 @@ Battery storage changes that. Your panels charge your batteries during the day, 
 
 EAR Engineering installs solar battery storage systems for homes, businesses and commercial properties across Somerset West, Stellenbosch and the Helderberg. We install batteries as part of a new solar system or as an addition to an existing installation.
 
-Call EAR Engineering: 021 855 4462
+Call EAR Engineering: 076 973 7329
 
 Why Battery Storage Makes Financial Sense
 A solar installation without battery storage still saves money, but it has a fundamental limitation. You only benefit from the power your panels produce while you are actively using it. For most households, the peak production window is during the middle of the day when people are at work or school and electricity demand at home is at its lowest. The hours when demand is highest, typically evenings when everyone is home, are also when the panels are producing the least.
@@ -111,12 +111,12 @@ What areas do you cover?
 We cover Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Grabouw and Cape Town. Our base is in Somerset West so response times across the Helderberg are especially fast.
 
 How do I get a quote?
-Call us on 021 855 4462 or send us a message. A more accurate quote can be given once we have assessed your property, existing setup and energy requirements in person.
+Call us on 076 973 7329 or send us a message. A more accurate quote can be given once we have assessed your property, existing setup and energy requirements in person.
 
 Get in Touch
 Battery storage is what makes a solar system work for you around the clock, not just during daylight hours. If you are ready to get more from your solar investment or want to add storage to your existing panels, EAR Engineering can assess your setup and recommend the right solution.
 
-Call EAR Engineering: 021 855 4462
+Call EAR Engineering: 076 973 7329
 Based in Somerset West | Serving the Helderberg, Boland and greater Western Cape
 1-Hour Callbacks during business hours. Call for immediate emergencies.
 
@@ -146,7 +146,7 @@ Schema
 @type: ElectricalContractor
 name: EAR Engineering
 address: Abelia St, Heldervue, Cape Town, 7130
-telephone: 021 855 4462
+telephone: 076 973 7329
 currenciesAccepted: ZAR
 areaServed: Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Grabouw, Cape Town
 hasOfferCatalog: Solar Battery Storage Installation, Battery System Sizing, Commercial Battery Storage

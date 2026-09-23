@@ -32,7 +32,7 @@ export default function SomersetWestAreaPage() {
 
     const somersetFaqs = [
         { q: "Are you actually based in Somerset West?", a: "Yes. Our office is at 60 Abelia St, Somerset West, Cape Town, 7130. We are not a national company dispatching contractors from elsewhere. Our team lives and works in the Helderberg and Somerset West is our primary area." },
-        { q: "How quickly can you respond to an electrical fault in Somerset West?", a: "Because we are based in Heldervue, we can reach most parts of Somerset West quickly. For urgent faults, call us directly on 021 855 4462 and we will get to you as fast as we can. We offer same-day attendance for emergencies when our schedule allows." },
+        { q: "How quickly can you respond to an electrical fault in Somerset West?", a: "Because we are based in Heldervue, we can reach most parts of Somerset West quickly. For urgent faults, call us directly on 076 973 7329 and we will get to you as fast as we can. We offer same-day attendance for emergencies when our schedule allows." },
         { q: "Do you work in the secure estates around Somerset West?", a: "Yes. We work regularly in estates including Sitari Country Estate, Erinvale Golf Estate, Croydon Vineyard, Paardevlei and others across Somerset West. We are familiar with the access and compliance requirements that most estates have for contractors." },
         { q: "My DB board keeps tripping since load shedding started. What should I do?", a: "This is a very common problem in Somerset West. Repeated load shedding cycles and the power surges that happen when the grid is restored put strain on older DB boards and can cause breakers to fail. Call us and we will come out, assess the board, and tell you whether a repair, upgrade or surge protection installation is the right solution." },
         { q: "I am selling my property in Somerset West and need a COC. How long does it take?", a: "For straightforward properties where the installation is already compliant, we can often issue the COC on the same visit. If repairs are needed first, the timeline depends on what is required. Call us early in your sale process so we have enough time to work around any transfer deadline." },
@@ -40,7 +40,7 @@ export default function SomersetWestAreaPage() {
         { q: "Can you install air conditioning in my Somerset West home or office?", a: "Yes. We install split unit and inverter air conditioners for residential and commercial clients across Somerset West. We are brand-neutral and recommend the right unit for your space and budget." },
         { q: "Do you work on commercial properties in Somerset West?", a: "Yes. We handle electrical work for commercial and retail properties across Somerset West, including around the Somerset Mall precinct, Waterstone Village, Techno Park and the Main Road commercial strip. We also have a long track record of working with property management companies in the area." },
         { q: "What suburbs of Somerset West do you cover?", a: "We cover all of Somerset West, including Heldervue, Parel Vallei, Heritage Park, Sitari Country Estate, Erinvale, Paardevlei, Somerset Ridge, Schonenberg, Croydon, Firgrove, Sir Lowry's Pass Village and Somerset West Central, among others." },
-        { q: "How do I get a quote for electrical work in Somerset West?", a: "Call us on 021 855 4462 or send us a message. We will arrange a visit to your property and give you a clear quote once we have seen what the job involves." }
+        { q: "How do I get a quote for electrical work in Somerset West?", a: "Call us on 076 973 7329 or send us a message. We will arrange a visit to your property and give you a clear quote once we have seen what the job involves." }
     ];
 
     const localBusinessSchema = {
@@ -55,7 +55,7 @@ export default function SomersetWestAreaPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "url": "https://earengineering.co.za",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Somerset West", "Heldervue", "Parel Vallei", "Heritage Park", "Sitari Country Estate", "Erinvale", "Paardevlei", "Somerset Ridge"],
@@ -92,7 +92,7 @@ export default function SomersetWestAreaPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>Electrical, Solar & Aircon Services in Somerset West | EAR Engineering</title>
-            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Somerset West and the Helderberg. Based in Heldervue. Call 021 855 4462." />
+            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Somerset West and the Helderberg. Based in Heldervue. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/areas/somerset-west" />
 
             <Header

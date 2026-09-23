@@ -30,7 +30,7 @@ export default function CapeTownAreaPage() {
 
     const capeTownFaqs = [
         { q: "Do you really cover Cape Town?", a: "Yes. Our office is at 60 Abelia St, Somerset West, Cape Town, 7130, and we take on work right across the city for commercial and residential clients. We are a registered Cape Town team, not a national company sending someone from far away." },
-        { q: "How quickly can you get into the city for a job?", a: "Most of Cape Town is around forty minutes from our base on the N2, so we book visits in advance where we can. For urgent faults, call us on 021 855 4462 and we will arrange to get someone out to you as soon as possible." },
+        { q: "How quickly can you get into the city for a job?", a: "Most of Cape Town is around forty minutes from our base on the N2, so we book visits in advance where we can. For urgent faults, call us on 076 973 7329 and we will arrange to get someone out to you as soon as possible." },
         { q: "Do you do commercial and office electrical work?", a: "Yes. A big part of our city work is commercial, from office fit-outs and retail premises to industrial units. We handle installations, maintenance, generators, three-phase supply and COCs for businesses across Cape Town." },
         { q: "Do you work with body corporates and apartment blocks?", a: "Yes. We work with body corporates and managing agents on apartment blocks, especially around the Atlantic Seaboard and City Bowl. We handle shared electrical work, repairs, COCs and the kind of jobs that need to be coordinated across a building." },
         { q: "My building is old and the wiring is original. Should I be worried?", a: "Often, yes. A lot of the City Bowl and inner-city buildings still run on wiring that is decades old and was never built for today's demand. We inspect the installation, tell you honestly what is safe, and plan rewiring or upgrades around how the building is used." },
@@ -38,7 +38,7 @@ export default function CapeTownAreaPage() {
         { q: "Do you install solar in Cape Town?", a: "Yes. The flat roofs on offices, warehouses and apartment blocks are ideal for solar, and a commercial system with battery backup protects you from load shedding while bringing down a heavy bill. We fit solar for businesses, body corporates and homes across the city." },
         { q: "Can you install air conditioning for offices and shops in Cape Town?", a: "Yes. We supply and install split units and inverter aircons for offices, shops and apartments, and we are comfortable handling multiple units across a commercial building. We recommend units that run quietly and keep the running costs down." },
         { q: "What parts of Cape Town do you cover?", a: "We cover the city broadly, including the CBD and City Bowl, the Atlantic Seaboard, the Southern Suburbs, Woodstock and Salt River, Observatory, Century City, Constantia, and the industrial areas around Epping and Montague Gardens." },
-        { q: "How do I get a quote for electrical work in Cape Town?", a: "Call us on 021 855 4462 or send us a message. We will arrange a visit to your property and give you a clear price once we have seen what the job needs." }
+        { q: "How do I get a quote for electrical work in Cape Town?", a: "Call us on 076 973 7329 or send us a message. We will arrange a visit to your property and give you a clear price once we have seen what the job needs." }
     ];
 
     const localBusinessSchema = {
@@ -53,7 +53,7 @@ export default function CapeTownAreaPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "url": "https://earengineering.co.za",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Cape Town", "City Bowl", "Atlantic Seaboard", "Southern Suburbs", "Woodstock", "Observatory", "Century City", "Constantia"],
@@ -90,7 +90,7 @@ export default function CapeTownAreaPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>Electrical, Solar & Aircon Services in Cape Town | EAR Engineering</title>
-            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Cape Town, for commercial, industrial and residential clients. Call 021 855 4462." />
+            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Cape Town, for commercial, industrial and residential clients. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/areas/cape-town" />
 
             <Header

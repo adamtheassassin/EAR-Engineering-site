@@ -30,7 +30,7 @@ Solar power changes that equation. When you generate your own electricity, every
 
 EAR Engineering has been designing and installing solar power solutions across the Helderberg and Boland for six years. We work with homeowners, businesses, estates and farms across Somerset West, Stellenbosch and the surrounding areas. All our solar work is done by our own qualified team, and every installation comes with proper electrical certification.
 
-Talk to EAR Engineering About Solar: 021 855 4462
+Talk to EAR Engineering About Solar: 076 973 7329
 
 The Real Cost of Depending on the Grid
 Most people think about their electricity bill in terms of what they pay each month. But the more useful question is what that bill will look like in five or ten years if nothing changes. Eskom's approved tariff increases mean that grid electricity will continue to get more expensive regardless of what happens with load shedding.
@@ -86,7 +86,7 @@ Rural or remote property, no grid connection
 Fully independent off-grid solar system
 Off-Grid Solar page
 
-If you are still not sure which applies to you, call us on 021 855 4462 and we will ask a few questions and point you in the right direction.
+If you are still not sure which applies to you, call us on 076 973 7329 and we will ask a few questions and point you in the right direction.
 
 Real Solar Projects in the Helderberg and Boland
 We currently have a 100kW commercial solar system underway at Val De Vie Estate in Stellenbosch. This is a large-scale installation designed to significantly reduce the estate's electricity costs and provide reliable power during load shedding. It is one of a growing number of commercial and estate solar projects we have completed across the Western Cape.
@@ -155,12 +155,12 @@ What areas do you cover?
 We cover Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Grabouw and Cape Town. Our base is in Somerset West so our response times across the Helderberg are especially fast.
 
 How do I get started?
-Call us on 021 855 4462 or send us a message. We will ask a few questions about your property and energy needs, arrange a site visit, and come back to you with a clear recommendation and a quote once we have seen what is involved.
+Call us on 076 973 7329 or send us a message. We will ask a few questions about your property and energy needs, arrange a site visit, and come back to you with a clear recommendation and a quote once we have seen what is involved.
 
 Get in Touch
 Whether you are starting from scratch, upgrading an existing system, or dealing with a solar fault that needs fixing, EAR Engineering has the experience and the team to help. We cover the full solar lifecycle for homes, businesses and estates across Somerset West, Stellenbosch and the Helderberg.
 
-Call EAR Engineering: 021 855 4462
+Call EAR Engineering: 076 973 7329
 Based in Somerset West | Serving the Helderberg, Boland and greater Western Cape
 1-Hour Callbacks during business hours. Call for immediate emergencies.
 
@@ -196,7 +196,7 @@ LocalBusiness Schema
 @type: ElectricalContractor
 name: EAR Engineering
 address: Abelia St, Heldervue, Cape Town, 7130
-telephone: 021 855 4462
+telephone: 076 973 7329
 currenciesAccepted: ZAR
 areaServed: Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Grabouw, Cape Town
 hasOfferCatalog: Solar Installation, Solar Panel Repair, Solar Panel Maintenance, Solar Battery Storage, Solar Inverter Installation, Off-Grid Solar

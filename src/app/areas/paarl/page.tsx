@@ -30,7 +30,7 @@ export default function PaarlAreaPage() {
 
     const paarlFaqs = [
         { q: "Do you really cover Paarl?", a: "Yes. Our office is at 60 Abelia St, Somerset West, Cape Town, 7130, and we work in Paarl regularly for homes, farms, packhouses and businesses. We are a Helderberg team that knows the Boland well, not a national company sending someone from far away." },
-        { q: "How quickly can you get to Paarl for a fault?", a: "Paarl is around thirty-five minutes from our base, so we plan visits ahead where we can. For urgent faults, call us on 021 855 4462 and we will get someone out to you as soon as we can." },
+        { q: "How quickly can you get to Paarl for a fault?", a: "Paarl is around thirty-five minutes from our base, so we plan visits ahead where we can. For urgent faults, call us on 076 973 7329 and we will get someone out to you as soon as we can." },
         { q: "We run a packhouse and cannot lose power to our cold storage. Can you help?", a: "Yes. We do a lot of work for farms and packhouses in Paarl. We install generators and changeover switches, fit solar with battery backup, and make sure your boards and three-phase supply can carry the load, so cold storage and production keep running when the grid drops." },
         { q: "Do you do three-phase and industrial electrical work?", a: "Yes. A lot of Paarl runs on three-phase, from farm pumps and motors to packhouse and factory equipment. We handle three-phase supply, motor and pump work, and commercial installs, on top of everyday home wiring." },
         { q: "My DB board keeps tripping since load shedding started. What should I do?", a: "This is common across Paarl. The surges that hit when the power comes back on wear out older boards and their breakers. Call us and we will come out, check the board, and tell you whether a repair, an upgrade, or surge protection is the right fix." },
@@ -38,7 +38,7 @@ export default function PaarlAreaPage() {
         { q: "Do you install solar in Paarl?", a: "Yes. Paarl gets long, hot, sunny days, which makes it strong for solar. The big roofs on farm sheds and packhouses are ideal, and we also fit systems on homes across the suburbs. A solar system with battery backup cuts your bills and keeps you running through load shedding." },
         { q: "Can you install air conditioning in my Paarl home or business?", a: "Yes. Paarl summers are some of the hottest in the Cape. We fit split units and inverter aircons for homes, offices and shops, and we are comfortable with larger setups for commercial premises. We recommend the unit that suits the space and the budget." },
         { q: "What parts of Paarl do you cover?", a: "We cover all of Paarl, including Paarl Central and Main Street, Courtrai, Northern Paarl, Southern Paarl, Klein Parys, Denneburg, Val de Vie and Boschenmeer estates, and the surrounding farms and packhouses." },
-        { q: "How do I get a quote for electrical work in Paarl?", a: "Call us on 021 855 4462 or send us a message. We will arrange a visit to your property and give you a clear price once we have seen what the job needs." }
+        { q: "How do I get a quote for electrical work in Paarl?", a: "Call us on 076 973 7329 or send us a message. We will arrange a visit to your property and give you a clear price once we have seen what the job needs." }
     ];
 
     const localBusinessSchema = {
@@ -53,7 +53,7 @@ export default function PaarlAreaPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "url": "https://earengineering.co.za",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Paarl", "Courtrai", "Northern Paarl", "Southern Paarl", "Klein Parys", "Denneburg", "Val de Vie", "Boschenmeer"],
@@ -90,7 +90,7 @@ export default function PaarlAreaPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>Electrical, Solar & Aircon Services in Paarl | EAR Engineering</title>
-            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Paarl and the Boland, for homes, farms, packhouses and businesses. Call 021 855 4462." />
+            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Paarl and the Boland, for homes, farms, packhouses and businesses. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/areas/paarl" />
 
             <Header

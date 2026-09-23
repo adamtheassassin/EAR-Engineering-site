@@ -22,7 +22,7 @@ A solar system is a long-term investment. Quality panels are designed to produce
 
 If your electricity bill has crept back up, your monitoring app is showing lower output than expected, or something has visibly changed with your system, it is worth having it looked at. EAR Engineering carries out solar panel repairs and maintenance for residential and commercial systems across Somerset West, Stellenbosch and the Helderberg. We work on systems we have installed and on systems installed by other companies.
 
-Call EAR Engineering: 021 855 4462
+Call EAR Engineering: 076 973 7329
 
 A Solar System That Is Not Performing Is Costing You Money
 One of the less obvious risks of owning a solar system is that underperformance is often invisible. Your lights still work, your inverter still shows green, and life carries on normally. But if your panels are dirty, a connection has degraded, a panel has been damaged, or your inverter is running below capacity, your system is producing less energy than it should be. Every unit it falls short is a unit you are buying from the grid at Eskom's current tariff.
@@ -160,14 +160,14 @@ What areas do you cover for solar repairs?
 We cover Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Grabouw and Cape Town. Our base is in Somerset West so our response times across the Helderberg are especially fast.
 
 How do I get a quote for a repair or maintenance visit?
-Call us on 021 855 4462 or send us a message. Describe what you have noticed and we will arrange a visit. A more accurate quote for any repair work can be given once we have assessed the system in person.
+Call us on 076 973 7329 or send us a message. Describe what you have noticed and we will arrange a visit. A more accurate quote for any repair work can be given once we have assessed the system in person.
 
 Get in Touch
 If your solar system is not performing the way it should, every day without attention is a day it is not delivering the return you invested in. Whether you need a fault diagnosed, a damaged panel replaced, or a routine maintenance visit to keep your system running at full output, EAR Engineering can help.
 
 Call us or send a message and we will arrange a visit at a time that suits you.
 
-Call EAR Engineering: 021 855 4462
+Call EAR Engineering: 076 973 7329
 Based in Somerset West | Serving the Helderberg, Boland and greater Western Cape
 1-Hour Callbacks during business hours. Call for immediate emergencies.
 
@@ -203,7 +203,7 @@ LocalBusiness Schema
 @type: ElectricalContractor
 name: EAR Engineering
 address: Abelia St, Heldervue, Cape Town, 7130
-telephone: 021 855 4462
+telephone: 076 973 7329
 currenciesAccepted: ZAR
 areaServed: Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Grabouw, Cape Town
 hasOfferCatalog: Solar Panel Repair, Solar Panel Maintenance, Solar Panel Cleaning, Inverter Troubleshooting, Battery Fault Diagnosis

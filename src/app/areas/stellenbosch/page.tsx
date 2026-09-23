@@ -31,7 +31,7 @@ export default function StellenboschAreaPage() {
 
     const stellenboschFaqs = [
         { q: "Do you really cover Stellenbosch?", a: "Yes. Our office is at 60 Abelia St, Somerset West, Cape Town, 7130, and Stellenbosch is a short drive up the R44. We work in Stellenbosch regularly for homes, wine farms, estates and businesses, and our team lives and works in the area. We are not a national company sending someone from far away." },
-        { q: "How quickly can you get to an electrical fault in Stellenbosch?", a: "Stellenbosch is about half an hour from our base, so we get there often. For urgent faults, call us on 021 855 4462 and we will come out as soon as we can. When our schedule allows, we attend emergencies on the same day." },
+        { q: "How quickly can you get to an electrical fault in Stellenbosch?", a: "Stellenbosch is about half an hour from our base, so we get there often. For urgent faults, call us on 076 973 7329 and we will come out as soon as we can. When our schedule allows, we attend emergencies on the same day." },
         { q: "We run a wine farm and need electrical work on the cellar and outbuildings. Can you help?", a: "Yes. We do plenty of work on the farms and estates around Stellenbosch, from cellar and pump electrics to outbuildings, cottages and three-phase supply. We understand that downtime during harvest is costly, so we plan the work around your season and your operation." },
         { q: "My house in Dorp Street is old and the wiring worries me. What should we do?", a: "A lot of the older homes around Dorp Street and the historic centre still run on wiring that is decades out of date and was never built for today's load. We inspect the whole installation, tell you honestly what is safe and what is not, and sort out rewiring or upgrades in a way that respects an older property." },
         { q: "My DB board keeps tripping since load shedding started. What should I do?", a: "This is common across Stellenbosch. The surges that hit when the power comes back on wear out older boards and their breakers. Call us and we will come out, check the board, and tell you whether a repair, an upgrade, or surge protection is the right fix." },
@@ -54,7 +54,7 @@ export default function StellenboschAreaPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "url": "https://earengineering.co.za",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Stellenbosch", "Dalsig", "Mostertsdrift", "Brandwacht", "Die Boord", "Paradyskloof", "Welgevonden Estate", "Technopark"],
@@ -91,7 +91,7 @@ export default function StellenboschAreaPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
             <title>Electrical, Solar & Aircon Services in Stellenbosch | EAR Engineering</title>
-            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Stellenbosch and the Winelands, including wine farms, estates and Technopark. Call 021 855 4462." />
+            <meta name="description" content="EAR Engineering provides electrical, solar and air conditioning services across Stellenbosch and the Winelands, including wine farms, estates and Technopark. Call 076 973 7329." />
             <link rel="canonical" href="https://earengineering.co.za/areas/stellenbosch" />
 
             <Header

@@ -36,7 +36,7 @@ export default function SolarBatteryStoragePage() {
         { q: "What happens to the batteries during a power outage?", a: "During an outage, the system automatically switches to battery power and your property continues running from stored energy. How long the batteries last depends on their capacity and what you are running. Essential appliances on a well-sized system can typically run through a standard load shedding cycle and into the following morning before the panels start charging again." },
         { q: "Is battery storage worth it if load shedding improves?", a: "Yes. Even without load shedding as a factor, battery storage increases the proportion of your electricity that comes from your own panels rather than the grid. As Eskom tariffs continue to rise, every unit you self-consume rather than buy becomes more valuable. The financial case for battery storage is not dependent on load shedding continuing at current levels." },
         { q: "What areas do you cover?", a: "We cover Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Durbanville and Cape Town. Our base is in Somerset West so response times across the Helderberg are especially fast." },
-        { q: "How do I get a quote?", a: "Call us on 021 855 4462 or send us a message. A more accurate quote can be given once we have assessed your property, existing setup and energy requirements in person." }
+        { q: "How do I get a quote?", a: "Call us on 076 973 7329 or send us a message. A more accurate quote can be given once we have assessed your property, existing setup and energy requirements in person." }
     ];
 
     const localBusinessSchema = {
@@ -51,7 +51,7 @@ export default function SolarBatteryStoragePage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Somerset West", "Strand", "Gordon's Bay", "Stellenbosch", "Franschhoek", "Paarl", "Durbanville", "Cape Town"],
         "hasOfferCatalog": {

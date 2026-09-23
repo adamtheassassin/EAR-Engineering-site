@@ -25,7 +25,7 @@ Whether your DB board is tripping in Parel Vallei, you need a COC before a prope
 
 EAR Engineering is based on Abelia Street in Heldervue, right in the heart of Somerset West. We have been working across the Helderberg for over 18 years, and Somerset West is our home territory. We know the estates, the older suburbs, the commercial strips, and the property managers who need someone reliable on call.
 
-Call EAR Engineering: 021 855 4462
+Call EAR Engineering: 076 973 7329
 
 Local Electricians Who Know Somerset West
 Somerset West is not one neighbourhood. It covers more than 65 suburbs, from the upmarket security estates of Sitari Country Estate and Croydon Vineyard to the established family suburbs of Heritage Park and Somerset Ridge, the bustling retail precinct around Somerset Mall, and the wine estate properties stretching toward Vergelegen and Lourensford. Each area has its own character, its own property types, and its own electrical challenges.
@@ -117,7 +117,7 @@ Are you actually based in Somerset West?
 Yes. Our office is on Abelia Street in Heldervue, Somerset West. We are not a national company dispatching contractors from elsewhere. Our team lives and works in the Helderberg and Somerset West is our primary area.
 
 How quickly can you respond to an electrical fault in Somerset West?
-Because we are based in Heldervue, we can reach most parts of Somerset West quickly. For urgent faults, call us directly on 021 855 4462 and we will get to you as fast as we can. We offer same-day attendance for emergencies when our schedule allows.
+Because we are based in Heldervue, we can reach most parts of Somerset West quickly. For urgent faults, call us directly on 076 973 7329 and we will get to you as fast as we can. We offer same-day attendance for emergencies when our schedule allows.
 
 Do you work in the secure estates around Somerset West?
 Yes. We work regularly in estates including Sitari Country Estate, Erinvale Golf Estate, Croydon Vineyard, Paardevlei and others across Somerset West. We are familiar with the access and compliance requirements that most estates have for contractors.
@@ -141,12 +141,12 @@ What suburbs of Somerset West do you cover?
 We cover all of Somerset West, including Heldervue, Parel Vallei, Heritage Park, Sitari Country Estate, Erinvale, Paardevlei, Somerset Ridge, Schonenberg, Croydon, Firgrove, Sir Lowry's Pass Village and Somerset West Central, among others.
 
 How do I get a quote for electrical work in Somerset West?
-Call us on 021 855 4462 or send us a message. We will arrange a visit to your property and give you a clear quote once we have seen what the job involves.
+Call us on 076 973 7329 or send us a message. We will arrange a visit to your property and give you a clear quote once we have seen what the job involves.
 
 Contact EAR Engineering in Somerset West
 EAR Engineering is Somerset West's local electrician, solar installer and air conditioning specialist. We are based in Heldervue and have been serving homes, businesses and estates across this area for over 18 years. Whatever the job, we will come to you, assess what needs to be done, and give you a straight answer on what it will cost.
 
-Call Us: 021 855 4462
+Call Us: 076 973 7329
 EAR Engineering | Abelia Street, Heldervue, Somerset West, 7130
 1-Hour Callbacks during business hours. Call for immediate emergencies.
 
@@ -156,7 +156,7 @@ Page Metadata
 
 SEO Title (under 60 characters)
 Electrical, Solar & Aircon Services in Somerset West | EAR Engineering
-EAR Engineering provides electrical, solar and air conditioning services across Somerset West and the Helderberg. Based in Heldervue. Call 021 855 4462.
+EAR Engineering provides electrical, solar and air conditioning services across Somerset West and the Helderberg. Based in Heldervue. Call 076 973 7329.
 
 H1
 Electrical, Solar and Air Conditioning Services in Somerset West
@@ -183,7 +183,7 @@ LocalBusiness Schema
 @type: ElectricalContractor
 name: EAR Engineering
 address: Abelia St, Heldervue, Cape Town, 7130
-telephone: 021 855 4462
+telephone: 076 973 7329
 url: earengineering.co.za
 currenciesAccepted: ZAR
 areaServed: Somerset West, Heldervue, Parel Vallei, Heritage Park, Sitari Country Estate, Erinvale, Paardevlei, Somerset Ridge

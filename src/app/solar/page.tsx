@@ -34,7 +34,7 @@ export default function SolarParentPage() {
         { q: "What happens if my solar system stops working?", a: "Call us. We carry out fault diagnosis on solar systems and can identify whether the issue is with the panels, the inverter, the batteries or the electrical connections. Most faults can be diagnosed and repaired in a single visit." },
         { q: "Do you service solar systems installed by other companies?", a: "Yes. We carry out repairs, maintenance and upgrades on solar systems regardless of who originally installed them. If your system is underperforming or you are not sure it was installed correctly, we can assess it and tell you what needs attention." },
         { q: "What areas do you cover?", a: "We cover Somerset West, Strand, Gordon's Bay, Stellenbosch, Franschhoek, Paarl, Durbanville and Cape Town. Our base is in Somerset West so our response times across the Helderberg are especially fast." },
-        { q: "How do I get started?", a: "Call us on 021 855 4462 or send us a message. We will ask a few questions about your property and energy needs, arrange a site visit, and come back to you with a clear recommendation and a quote once we have seen what is involved." }
+        { q: "How do I get started?", a: "Call us on 076 973 7329 or send us a message. We will ask a few questions about your property and energy needs, arrange a site visit, and come back to you with a clear recommendation and a quote once we have seen what is involved." }
     ];
 
     const localBusinessSchema = {
@@ -49,7 +49,7 @@ export default function SolarParentPage() {
             "postalCode": "7130",
             "addressCountry": "ZA"
         },
-        "telephone": "021 855 4462",
+        "telephone": "076 973 7329",
         "currenciesAccepted": "ZAR",
         "areaServed": ["Somerset West", "Strand", "Gordon's Bay", "Stellenbosch", "Franschhoek", "Paarl", "Durbanville", "Cape Town"],
         "hasOfferCatalog": {
@@ -261,7 +261,7 @@ export default function SolarParentPage() {
                             </table>
                         </div>
                         <div className="text-center text-lg text-gray-600 font-medium">
-                            If you are still not sure which applies to you, call us on <strong>021 855 4462</strong> and we will ask a few questions and point you in the right direction.
+                            If you are still not sure which applies to you, call us on <strong>076 973 7329</strong> and we will ask a few questions and point you in the right direction.
                         </div>
                     </div>
                 </section>
