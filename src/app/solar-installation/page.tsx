@@ -191,7 +191,7 @@ export default function SolarInstallationPage() {
                                     <div className="bg-white/95 backdrop-blur-sm p-6 rounded-2xl shadow-sm border border-gray-200/60 border-l-4 border-l-[#015CAB] transition-transform hover:-translate-y-1">
                                         <h3 className="text-xl font-bold text-gray-900 mb-2">Val De Vine Estate, Stellenbosch</h3>
                                         <p className="text-gray-700 font-medium">
-                                            We are currently installing a 100kW commercial solar system at Val De Vine Estate in Stellenbosch. This is a large-scale project that will significantly reduce the estate's electricity costs and provide reliable power during load shedding.
+                                            We are currently installing a 100kW commercial solar system at Val De Vine Estate in Stellenbosch. This is a large-scale project that will significantly reduce the estate&apos;s electricity costs and provide reliable power during load shedding.
                                         </p>
                                     </div>
 
@@ -444,6 +444,10 @@ export default function SolarInstallationPage() {
                             </div>
                         </div>
                     </div>
+                </section>
+
+                <section className="container mx-auto px-4 max-w-4xl py-8 text-lg text-gray-700">
+                    <p>If your main goal is to heat your water with sunlight, take a look at our <Link href="/solar-geyser" className="text-[#015CAB] font-bold underline">solar geyser installation service</Link>.</p>
                 </section>
 
                 <FAQ faqs={solarFaqs} />

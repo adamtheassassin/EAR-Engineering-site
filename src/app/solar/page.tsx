@@ -136,7 +136,7 @@ export default function SolarParentPage() {
                                 <FaHouseChimney className="w-10 h-10 text-[#FFCA08] mb-6" />
                                 <h3 className="text-2xl font-extrabold text-white mb-4">Residential Homes</h3>
                                 <p className="text-blue-50 font-medium leading-relaxed mb-4 flex-1">
-                                    A solar system that offsets most of your electricity usage locks in a large portion of your energy costs at today's price, shielding you from future increases. In the Western Cape, where sunshine hours are consistently high throughout the year, systems here produce energy reliably and the financial returns are among the strongest in the country.
+                                    A solar system that offsets most of your electricity usage locks in a large portion of your energy costs at today&apos;s price, shielding you from future increases. In the Western Cape, where sunshine hours are consistently high throughout the year, systems here produce energy reliably and the financial returns are among the strongest in the country.
                                 </p>
                             </div>
                         </div>
@@ -283,10 +283,10 @@ export default function SolarParentPage() {
                                     Real Solar Projects in the Helderberg and Boland
                                 </h2>
                                 <p className="text-gray-700 font-medium leading-relaxed mb-6 text-lg">
-                                    We currently have a 100kW commercial solar system underway at Val De Vie Estate in Stellenbosch. This is a large-scale installation designed to significantly reduce the estate's electricity costs and provide reliable power during load shedding. It is one of a growing number of commercial and estate solar projects we have completed across the Western Cape.
+                                    We currently have a 100kW commercial solar system underway at Val De Vie Estate in Stellenbosch. This is a large-scale installation designed to significantly reduce the estate&apos;s electricity costs and provide reliable power during load shedding. It is one of a growing number of commercial and estate solar projects we have completed across the Western Cape.
                                 </p>
                                 <p className="text-gray-700 font-medium leading-relaxed">
-                                    We also install residential solar systems across Somerset West, Strand, Gordon's Bay, Franschhoek, Paarl and Durbanville. From a battery backup setup in a Parel Vallei townhouse to a full hybrid system on a working farm near Durbanville, each project is designed around the specific property and the client's actual energy needs.
+                                    We also install residential solar systems across Somerset West, Strand, Gordon&apos;s Bay, Franschhoek, Paarl and Durbanville. From a battery backup setup in a Parel Vallei townhouse to a full hybrid system on a working farm near Durbanville, each project is designed around the specific property and the client&apos;s actual energy needs.
                                 </p>
                             </div>
                         </div>
@@ -376,6 +376,10 @@ export default function SolarParentPage() {
                             })}
                         </div>
                     </div>
+                </section>
+
+                <section className="container mx-auto px-4 max-w-4xl py-8 text-lg text-gray-700">
+                    <p>If you want to use the sun to heat your water, read about <Link href="/solar-geyser" className="text-[#015CAB] font-bold underline">solar geysers in Cape Town</Link>. You can also compare <Link href="/heat-pump-installation" className="text-[#015CAB] font-bold underline">water heating with a heat pump</Link>.</p>
                 </section>
 
                 <FAQ faqs={solarFaqs} />

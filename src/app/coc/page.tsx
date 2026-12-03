@@ -128,7 +128,7 @@ export default function COCPage() {
                             <div className="bg-[#015CAB] p-8 rounded-2xl shadow-xl flex flex-col items-center md:items-start text-center md:text-left border border-[#01418A]">
                                 <h3 className="text-xl font-extrabold text-white mb-4">A Straightforward Process</h3>
                                 <p className="text-blue-50 font-medium leading-relaxed mb-4">
-                                    A lot of people only think about their COC when something is forcing them to act—usually a property transfer that cannot proceed without one, or a landlord or insurer asking for documentation. Getting a COC doesn't have to be complicated. You call a registered electrician, they inspect the installation, fix anything that does not meet the required standard, and issue the certificate.
+                                    A lot of people only think about their COC when something is forcing them to act—usually a property transfer that cannot proceed without one, or a landlord or insurer asking for documentation. Getting a COC doesn&apos;t have to be complicated. You call a registered electrician, they inspect the installation, fix anything that does not meet the required standard, and issue the certificate.
                                 </p>
                             </div>
 

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, useEffect } from "react";
 import { FaPhone as Phone, FaBars as Bars, FaXmark as XMark } from "react-icons/fa6";
 import { CONTACT } from "@/lib/constants";
@@ -45,21 +46,21 @@ export default function Header({ onOpenModal, mobileCtaText, mobileCtaIcon }: He
         <>
             <header className="sticky top-0 z-50 w-full bg-white border-b shadow-sm h-16 md:h-20 transition-all">
                 <div className="container mx-auto px-4 h-full flex items-center justify-between">
-                    <a href="/" className="flex items-center">
+                    <Link href="/" className="flex items-center">
                         <img
                             src="/EAR Engineering Menu Logo.png"
                             alt="EAR Electrical Engineering Electrician Somerset West"
                             className="h-14 md:h-18 w-auto object-contain"
                         />
-                    </a>
+                    </Link>
 
                     <div className="hidden md:flex items-center gap-6">
-                        <a
+                        <Link
                             href="/"
                             className="font-semibold text-gray-700 hover:text-[#015CAB] transition text-sm lg:text-base whitespace-nowrap"
                         >
                             Home
-                        </a>
+                        </Link>
                         <a
                             href="/services"
                             className="font-semibold text-gray-700 hover:text-[#015CAB] transition text-sm lg:text-base whitespace-nowrap"
@@ -116,12 +117,12 @@ export default function Header({ onOpenModal, mobileCtaText, mobileCtaIcon }: He
                 {/* Mobile Menu Dropdown */}
                 {isMobileMenuOpen && (
                     <div className="md:hidden absolute top-full left-0 w-full bg-white border-b shadow-lg flex flex-col transition-all duration-300">
-                        <a
+                        <Link
                             href="/"
                             className="px-6 py-4 border-b border-gray-100 text-lg font-bold text-gray-800 hover:bg-gray-50 hover:text-[#015CAB] transition-colors"
                         >
                             Home
-                        </a>
+                        </Link>
                         <a
                             href="/services"
                             className="px-6 py-4 border-b border-gray-100 text-lg font-bold text-gray-800 hover:bg-gray-50 hover:text-[#015CAB] transition-colors"

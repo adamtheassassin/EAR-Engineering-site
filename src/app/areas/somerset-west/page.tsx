@@ -129,7 +129,7 @@ export default function SomersetWestAreaPage() {
                                     Somerset West is not one neighbourhood. It covers more than 65 suburbs, from the upmarket security estates of Sitari Country Estate and Croydon Vineyard to the established family suburbs of Heritage Park and Somerset Ridge, the bustling retail precinct around Somerset Mall, and the wine estate properties stretching toward Vergelegen and Lourensford.
                                 </p>
                                 <p className="text-gray-700 font-medium leading-relaxed mb-4">
-                                    Older suburbs like Heldervue and Firgrove often have electrical installations that have not been updated in decades. Many homes in these areas are still running on DB boards that were installed when the household had a fraction of today's electrical load.
+                                    Older suburbs like Heldervue and Firgrove often have electrical installations that have not been updated in decades. Many homes in these areas are still running on DB boards that were installed when the household had a fraction of today&apos;s electrical load.
                                 </p>
                                 <p className="text-gray-700 font-medium leading-relaxed mb-6">
                                     The Somerset West City Improvement District has flagged power surge damage as one of the most common electrical complaints in the area, particularly in homes that do not have <Link href="/db-board-upgrades-and-repairs" className="text-[#015CAB] underline hover:text-[#013f75] font-bold">surge protection fitted at the DB board</Link>. It is one of the most practical upgrades we recommend for any Somerset West home.
@@ -231,7 +231,7 @@ export default function SomersetWestAreaPage() {
                                 </div>
                                 <h2 className="text-3xl font-bold mb-4">Solar Installation</h2>
                                 <p className="text-blue-50 font-medium leading-relaxed mb-6">
-                                    Somerset West sits in one of the best locations in the country for solar power. The Helderberg's sunshine hours are consistently high, which means a well-designed solar system produces energy reliably and delivers strong returns. We install <Link href="/solar-installation" className="text-[#FFCA08] underline font-bold">solar systems with battery backup</Link> to help you reduce bills and protect against load shedding.
+                                    Somerset West sits in one of the best locations in the country for solar power. The Helderberg&apos;s sunshine hours are consistently high, which means a well-designed solar system produces energy reliably and delivers strong returns. We install <Link href="/solar-installation" className="text-[#FFCA08] underline font-bold">solar systems with battery backup</Link> to help you reduce bills and protect against load shedding.
                                 </p>
                             </div>
                             <div>

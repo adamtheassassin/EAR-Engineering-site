@@ -170,5 +170,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: 'monthly',
             priority: 0.8,
         },
+        {
+            url: `${baseUrl}/solar-geyser`,
+            lastModified: getFileLastModified('solar-geyser'),
+            changeFrequency: 'monthly',
+            priority: 0.8,
+        },
+        {
+            url: `${baseUrl}/heat-pump-installation`,
+            lastModified: getFileLastModified('heat-pump-installation'),
+            changeFrequency: 'monthly',
+            priority: 0.8,
+        },
+        {
+            url: `${baseUrl}/ac-repair`,
+            lastModified: getFileLastModified('ac-repair'),
+            changeFrequency: 'monthly',
+            priority: 0.8,
+        },
+        {
+            url: `${baseUrl}/commercial-air-conditioning`,
+            lastModified: getFileLastModified('commercial-air-conditioning'),
+            changeFrequency: 'monthly',
+            priority: 0.8,
+        },
     ];
 }

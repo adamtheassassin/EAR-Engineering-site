@@ -10,8 +10,8 @@ export default function WhatsAppTracker() {
             
             // Check if it's a link to WhatsApp
             if (anchor && anchor.href && anchor.href.includes("wa.me")) {
-                if (typeof window !== "undefined" && (window as any).dataLayer) {
-                    (window as any).dataLayer.push({
+                if (typeof window !== "undefined" && (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer) {
+                    (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer?.push({
                         event: "whatsapp_click"
                     });
                 }
@@ -19,8 +19,8 @@ export default function WhatsAppTracker() {
             
             // Check if it's a phone call link
             if (anchor && anchor.href && anchor.href.startsWith("tel:")) {
-                if (typeof window !== "undefined" && (window as any).dataLayer) {
-                    (window as any).dataLayer.push({
+                if (typeof window !== "undefined" && (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer) {
+                    (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer?.push({
                         event: "phone_click"
                     });
                 }

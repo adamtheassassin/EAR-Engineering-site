@@ -280,7 +280,7 @@ export default function CommercialACPage() {
                                     <div className="h-full bg-white/95 backdrop-blur-sm p-6 md:p-8 rounded-2xl shadow-sm border border-gray-200/60 border-l-4 border-l-[#015CAB] transition-transform hover:-translate-y-1">
                                         <h3 className="text-xl font-bold text-gray-900 mb-4">De Zalze Estate, Stellenbosch</h3>
                                         <p className="text-gray-700 font-medium mb-4">
-                                            For the past 10 years, EAR Engineering has been the sole air conditioning provider for De Zalze Estate, working through the estate's rental agency. Our role covers new installations for properties across the estate, routine servicing and maintenance, fault diagnosis and repairs, and fast breakdown support when something stops working.
+                                            For the past 10 years, EAR Engineering has been the sole air conditioning provider for De Zalze Estate, working through the estate&apos;s rental agency. Our role covers new installations for properties across the estate, routine servicing and maintenance, fault diagnosis and repairs, and fast breakdown support when something stops working.
                                         </p>
                                         <p className="text-gray-700 font-medium">
                                             The fact that De Zalze has kept us on exclusively for a decade tells you the kind of service we provide. Estates and rental agencies stay with us because we show up, we do the job properly, and we are easy to reach when they need us.
@@ -301,7 +301,7 @@ export default function CommercialACPage() {
                                     <div className="absolute bottom-0 left-0 right-0 p-8 z-20 text-white space-y-2">
                                         <div className="inline-block px-3 py-1 bg-[#FFCA08] text-gray-900 text-sm font-bold rounded-lg mb-2 shadow-sm">Estate Management</div>
                                         <h4 className="text-3xl font-black">10 Year Partnership</h4>
-                                        <p className="font-medium text-white/90">Sole provider of air conditioning installs, servicing and repairs across De Zalze Estate's rental properties.</p>
+                                        <p className="font-medium text-white/90">Sole provider of air conditioning installs, servicing and repairs across De Zalze Estate&apos;s rental properties.</p>
                                     </div>
                                 </div>
 

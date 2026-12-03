@@ -119,7 +119,7 @@ export default function SolarOffGridPage() {
                                     Who Off-Grid Solar Is Right For
                                 </h2>
                                 <p className="text-gray-700 font-medium leading-relaxed mb-4 text-lg">
-                                    Not every property is connected to the municipal grid. Farms, smallholdings, remote cottages, agricultural operations and rural properties across the Western Cape often sit outside the reach of Eskom's infrastructure, or face connection costs that make grid power impractical. For these properties, an off-grid solar system is not a lifestyle choice. It is the most practical and cost-effective way to have reliable electricity.
+                                    Not every property is connected to the municipal grid. Farms, smallholdings, remote cottages, agricultural operations and rural properties across the Western Cape often sit outside the reach of Eskom&apos;s infrastructure, or face connection costs that make grid power impractical. For these properties, an off-grid solar system is not a lifestyle choice. It is the most practical and cost-effective way to have reliable electricity.
                                 </p>
                                 <p className="text-gray-700 font-medium leading-relaxed mb-4">
                                     Even for properties that could connect to the grid, there is a growing number of clients who choose off-grid or near-off-grid systems as a deliberate financial decision. When you factor in the rising cost of grid electricity, generating your own power independently makes strong financial sense.

@@ -262,7 +262,7 @@ export default function ElectricalServicesPage() {
                                     Real Projects.<br />Real Results.
                                 </h2>
                                 <p className="text-xl text-gray-700 font-medium mb-8 leading-relaxed">
-                                    We have been the trusted electrical contractor for some of the Helderberg and Boland's most demanding clients. Here are two examples of the long-term relationships we have built:
+                                    We have been the trusted electrical contractor for some of the Helderberg and Boland&apos;s most demanding clients. Here are two examples of the long-term relationships we have built:
                                 </p>
 
                                 <div className="flex-grow space-y-6">
@@ -479,6 +479,10 @@ export default function ElectricalServicesPage() {
                             </button>
                         </div>
                     </div>
+                </section>
+
+                <section className="container mx-auto px-4 max-w-4xl py-8 text-lg text-gray-700">
+                    <p>If you want to change the way you heat your household water, we also install <Link href="/heat-pump-installation" className="text-[#015CAB] font-bold underline">heat pumps for hot water</Link>.</p>
                 </section>
 
                 <FAQ faqs={electricalFaqs} />

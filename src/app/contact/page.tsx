@@ -46,8 +46,8 @@ export default function ContactPage() {
             if (response.ok) {
                 alert("Thank you for your message. We will get back to you shortly.");
                 setFormData({ customerName: "", customerEmail: "", customerPhone: "", serviceType: "", description: "" });
-                if (typeof window !== "undefined" && (window as any).dataLayer) {
-                    (window as any).dataLayer.push({
+                if (typeof window !== "undefined" && (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer) {
+                    (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer?.push({
                         event: "form_submission",
                         formType: "contact",
                     });

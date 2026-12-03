@@ -26,6 +26,7 @@ export default function ServicesPage() {
             seeAllHref: "/solar",
             services: [
                 { name: "Solar Installation", href: "/solar-installation" },
+                { name: "Solar Geyser Installation", href: "/solar-geyser" },
                 { name: "Repair & Maintenance", href: "/solar-repair-maintenance" },
                 { name: "Battery Storage", href: "/battery-storage" },
                 { name: "Inverter Installation", href: "/inverter-installation" },
@@ -39,6 +40,7 @@ export default function ServicesPage() {
             seeAllHref: "/electrical-services",
             services: [
                 { name: "Electrical Installations", href: "/electrical-services" },
+                { name: "Heat Pump Installation", href: "/heat-pump-installation" },
                 { name: "DB Board Upgrades & Repairs", href: "/db-board-upgrades-and-repairs" },
                 { name: "COC Certificates", href: "/coc" },
                 { name: "Generator Installations", href: "/generator-installation" },
