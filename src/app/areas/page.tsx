@@ -31,7 +31,7 @@ export default function AreasPage() {
                             Areas We <span className="text-[#015CAB]">Serve</span>
                         </h1>
                         <p className="text-xl text-gray-600 max-w-3xl mx-auto font-medium leading-relaxed">
-                            We're proud to provide professional electrical, solar, and air conditioning solutions to homes and businesses across the Western Cape. From residential properties to large commercial facilities, we've got you covered.
+                            We&apos;re proud to provide professional electrical, solar, and air conditioning solutions to homes and businesses across the Western Cape. From residential properties to large commercial facilities, we&apos;ve got you covered.
                         </p>
                     </div>
                 </section>

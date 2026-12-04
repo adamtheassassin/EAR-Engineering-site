@@ -7,12 +7,13 @@ interface HeroProps {
     title?: React.ReactNode;
     subtitle?: React.ReactNode;
     image?: string;
+    imageAlt?: string;
     ctaText?: string;
     ctaIcon?: React.ReactNode;
     whatsappLink?: string;
 }
 
-export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engineering.png", ctaText, ctaIcon, whatsappLink }: HeroProps) {
+export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engineering.png", ctaText, ctaIcon, whatsappLink, imageAlt = "Professional Engineering Services" }: HeroProps) {
     const location = "Helderberg & Cape Town";
 
     return (
@@ -42,7 +43,7 @@ export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engi
                         <div className="block lg:hidden w-full max-w-sm mx-auto aspect-[2/1] relative rounded-2xl overflow-hidden shadow-xl border-2 border-white/10">
                             <Image
                                 src={image}
-                                alt="Professional Engineering Services"
+                                alt={imageAlt}
                                 fill
                                 className="object-cover"
                                 priority
@@ -105,7 +106,7 @@ export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engi
                         <div className="relative h-[400px] lg:h-[480px] xl:h-[550px] w-full rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white/10 group">
                             <Image
                                 src={image}
-                                alt="Professional Engineering Services"
+                                alt={imageAlt}
                                 fill
                                 className="object-cover transition-transform duration-700 group-hover:scale-110"
                                 priority

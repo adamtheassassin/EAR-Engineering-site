@@ -127,10 +127,10 @@ export default function SolarRepairMaintenancePage() {
                                     One of the less obvious risks of owning a <Link href="/solar" className="text-[#015CAB] underline hover:text-[#013f75] font-bold">solar system</Link> is that underperformance is often invisible. Your lights still work, your inverter still shows green, and life carries on normally. But if your panels are dirty, a connection has degraded, a panel has been damaged, or your inverter is running below capacity, your system is producing less energy than it should be.
                                 </p>
                                 <p className="text-gray-700 font-medium leading-relaxed mb-4">
-                                    Every unit it falls short is a unit you are buying from the grid at Eskom's current tariff. For homeowners, this erodes the monthly saving that made the investment worthwhile. For businesses that installed solar specifically to reduce operating costs and eliminate diesel generator spend, an underperforming system means those savings are not materialising as expected.
+                                    Every unit it falls short is a unit you are buying from the grid at Eskom&apos;s current tariff. For homeowners, this erodes the monthly saving that made the investment worthwhile. For businesses that installed solar specifically to reduce operating costs and eliminate diesel generator spend, an underperforming system means those savings are not materialising as expected.
                                 </p>
                                 <p className="text-gray-700 font-medium leading-relaxed">
-                                    Regular maintenance is the most cost-effective way to protect your system's output and extend its lifespan. And when something does go wrong, getting it diagnosed and repaired quickly limits the financial impact.
+                                    Regular maintenance is the most cost-effective way to protect your system&apos;s output and extend its lifespan. And when something does go wrong, getting it diagnosed and repaired quickly limits the financial impact.
                                 </p>
                             </div>
                             <div className="relative h-[450px] w-full rounded-3xl overflow-hidden shadow-2xl border border-gray-100">
@@ -423,6 +423,10 @@ export default function SolarRepairMaintenancePage() {
                             <span className="font-medium text-gray-600">Need specific electrical assistance? Explore <Link href="/electrical-services" className="text-[#015CAB] underline font-bold hover:text-[#013f75] transition-colors">all electrical work on solar systems</Link>.</span>
                         </div>
                     </div>
+                </section>
+
+                <section className="container mx-auto px-4 max-w-4xl py-8 text-lg text-gray-700">
+                    <p>Planning a separate system to heat your water with the sun? Read about <Link href="/solar-geyser" className="text-[#015CAB] font-bold underline">solar water heating for your home</Link>.</p>
                 </section>
 
                 <FAQ faqs={solarFaqs} />

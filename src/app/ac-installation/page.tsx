@@ -330,7 +330,7 @@ export default function ACInstallationPage() {
                                     <div className="h-full bg-white/95 backdrop-blur-sm p-6 md:p-8 rounded-2xl shadow-sm border border-gray-200/60 border-l-4 border-l-[#015CAB] transition-transform hover:-translate-y-1">
                                         <h3 className="text-xl font-bold text-gray-900 mb-4">De Zalze Estate, Stellenbosch</h3>
                                         <p className="text-gray-700 font-medium mb-4">
-                                            For the past 10 years, EAR Engineering has been the sole air conditioning installation and maintenance provider for De Zalze Estate, working through the estate's rental agency. Our role covers new system installations for properties across the estate, routine servicing and preventative maintenance, fault diagnostics and repairs, and rapid-response breakdown support when something stops working.
+                                            For the past 10 years, EAR Engineering has been the sole air conditioning installation and maintenance provider for De Zalze Estate, working through the estate&apos;s rental agency. Our role covers new system installations for properties across the estate, routine servicing and preventative maintenance, fault diagnostics and repairs, and rapid-response breakdown support when something stops working.
                                         </p>
                                         <p className="text-gray-700 font-medium">
                                             The fact that De Zalze has appointed us exclusively for a decade reflects the kind of service we provide. Estates and rental agencies trust us because we show up, we do the job properly, and we are easy to reach when they need us.
@@ -353,7 +353,7 @@ export default function ACInstallationPage() {
                                     <div className="absolute bottom-0 left-0 right-0 p-8 z-20 text-white space-y-2">
                                         <div className="inline-block px-3 py-1 bg-[#FFCA08] text-gray-900 text-sm font-bold rounded-lg mb-2 shadow-sm">Estate Management</div>
                                         <h4 className="text-3xl font-black">10 Year Partnership</h4>
-                                        <p className="font-medium text-white/90">Sole provider of air conditioning installations, preventative maintenance and repairs for De Zalze Estate's rental properties.</p>
+                                        <p className="font-medium text-white/90">Sole provider of air conditioning installations, preventative maintenance and repairs for De Zalze Estate&apos;s rental properties.</p>
                                     </div>
                                 </div>
 
@@ -536,6 +536,10 @@ export default function ACInstallationPage() {
                             </button>
                         </div>
                     </div>
+                </section>
+
+                <section className="container mx-auto px-4 max-w-4xl py-8 text-lg text-gray-700">
+                    <p>If you are looking for a way to heat the water in your home, see our <Link href="/heat-pump-installation" className="text-[#015CAB] font-bold underline">heat pump water heating service</Link>.</p>
                 </section>
 
                 <FAQ faqs={acFaqs} />

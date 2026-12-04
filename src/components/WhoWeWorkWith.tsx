@@ -51,7 +51,7 @@ export default function WhoWeWorkWith() {
                         Who We Work With
                     </h2>
                     <p className="text-lg md:text-xl text-slate-700 leading-relaxed font-outfit font-semibold opacity-90">
-                        Whether you're a homeowner with a tripped DB board, a property manager keeping multiple buildings running, or a business owner who needs solar installed before the next load shedding season, you've found the right team.
+                        Whether you&apos;re a homeowner with a tripped DB board, a property manager keeping multiple buildings running, or a business owner who needs solar installed before the next load shedding season, you&apos;ve found the right team.
                     </p>
                 </div>
 

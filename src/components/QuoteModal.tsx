@@ -43,6 +43,7 @@ export default function QuoteModal({ isOpen, onClose, preselectedCategory }: Quo
     const subServicesMap: Record<string, string[]> = {
         "Electrical": [
             "New Installation / Wiring",
+            "Heat Pump Installation",
             "DB Board Replacement",
             "Fault Finding & Repairs",
             "COC Certificate",
@@ -58,6 +59,7 @@ export default function QuoteModal({ isOpen, onClose, preselectedCategory }: Quo
         ],
         "Solar": [
             "New Solar System",
+            "Solar Geyser Installation",
             "Battery Backup Solution",
             "System Upgrade / Expansion",
             "Commercial Solar",
@@ -188,8 +190,8 @@ export default function QuoteModal({ isOpen, onClose, preselectedCategory }: Quo
 
             if (response.ok) {
                 setIsSuccess(true);
-                if (typeof window !== "undefined" && (window as any).dataLayer) {
-                    (window as any).dataLayer.push({
+                if (typeof window !== "undefined" && (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer) {
+                    (window as Window & { dataLayer?: Record<string, unknown>[] }).dataLayer?.push({
                         event: "form_submission",
                         formType: "free_quote",
                         serviceCategory: category,
@@ -263,7 +265,7 @@ export default function QuoteModal({ isOpen, onClose, preselectedCategory }: Quo
                         <CheckCircle className="w-16 h-16 text-green-500 mx-auto mb-4" />
                         <h2 id="modal-title" className="text-2xl font-bold text-gray-900 mb-2">Request Received</h2>
                         <p className="text-gray-600 mb-6">
-                            Thank you! We'll contact you within 1 hour (during business hours) to discuss your requirements.
+                            Thank you! We&apos;ll contact you within 1 hour (during business hours) to discuss your requirements.
                         </p>
                         <button
                             onClick={onClose}

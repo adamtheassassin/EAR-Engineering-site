@@ -23,6 +23,7 @@ export default function Services({ onOpenModal }: ServicesProps) {
             hoverText: "hover:text-[#015CAB]",
             features: [
                 { name: "Electrical Installations", href: "/electrical-services" },
+                { name: "Heat Pump Installation", href: "/heat-pump-installation" },
                 { name: "DB Board Upgrades & Repairs", href: "/db-board-upgrades-and-repairs" },
                 { name: "COC Certificates", href: "/coc" },
                 { name: "Generator Installations", href: "/generator-installation" }
@@ -68,6 +69,7 @@ export default function Services({ onOpenModal }: ServicesProps) {
             hoverText: "hover:text-amber-600",
             features: [
                 { name: "Solar Installation", href: "/solar-installation" },
+                { name: "Solar Geyser Installation", href: "/solar-geyser" },
                 { name: "Battery Backup Solutions", href: "/battery-storage" },
                 { name: "Inverter Installation", href: "/inverter-installation" },
                 { name: "Off-Grid Solar", href: "/off-grid-solar" },

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { FaLocationDot as MapPin, FaPhone as Phone, FaEnvelope as Mail, FaClock as Clock, FaFacebook } from "react-icons/fa6";
 import { CONTACT } from "@/lib/constants";
 
@@ -19,6 +20,10 @@ export default function Footer() {
                     <p className="text-sm font-medium leading-relaxed mb-6 text-gray-600">
                         <strong>EAR Electrical Engineering Electrician Somerset West</strong> - Project-managed electrical, aircon & solar in Helderberg + Cape Town. Since 1994. Quality installations, zero guesswork.
                     </p>
+                    <ul className="space-y-2 text-sm font-semibold text-[#015CAB]">
+                        <li><Link href="/solar-geyser" className="hover:underline">Solar geysers</Link></li>
+                        <li><Link href="/heat-pump-installation" className="hover:underline">Heat pumps for hot water</Link></li>
+                    </ul>
                 </div>
 
                 <div className="md:col-span-3">

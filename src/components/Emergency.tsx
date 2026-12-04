@@ -33,7 +33,7 @@ export default function Emergency({ onOpenModal }: EmergencyProps) {
                         </h2>
                         <div className="flex flex-col md:flex-row md:items-center gap-1 md:gap-3 mt-1 md:mt-1.5">
                             <p className="text-sm md:text-base font-medium text-gray-300">
-                                Don't wait. We have <span className="font-bold text-white drop-shadow-sm">technicians on standby</span>.
+                                Don&apos;t wait. We have <span className="font-bold text-white drop-shadow-sm">technicians on standby</span>.
                             </p>
                             <span className="hidden md:inline-block text-gray-600">•</span>
                             <div className="inline-flex items-center justify-center md:justify-start gap-1.5 opacity-85 text-xs md:text-sm font-medium text-gray-400">

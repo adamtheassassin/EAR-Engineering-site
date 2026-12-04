@@ -192,7 +192,7 @@ export default function GeneratorInstallationPage() {
                                 Choosing the Right Generator
                             </h2>
                             <p className="text-xl text-gray-600 font-medium max-w-3xl mx-auto">
-                                Getting the sizing right starts with understanding what you actually need to power. We carry out a full load assessment so you don't overpay for an oversized unit or struggle with an undersized one.
+                                Getting the sizing right starts with understanding what you actually need to power. We carry out a full load assessment so you don&apos;t overpay for an oversized unit or struggle with an undersized one.
                             </p>
                         </div>
 

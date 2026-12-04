@@ -1,15 +1,7 @@
 import Image from "next/image";
 import { FaRegCircleCheck as CheckCircle2, FaShield as ShieldCheck, FaHelmetSafety as HardHat, FaIdBadge as FileBadge, FaFolderOpen as FolderGit2 } from "react-icons/fa6";
 
-export default function Trust() {
-    const points = [
-        { title: "Founded 1994", desc: "Decades of trusted engineering experience.", icon: ShieldCheck },
-        { title: "Local to Helderberg", desc: "Based in Somerset West, serving the broader Cape Town area.", icon: CheckCircle2 },
-        { title: "Fully Compliant", desc: "COC issued where applicable for complete peace of mind.", icon: FileBadge },
-        { title: "Owner-Led", desc: "Installs and complex projects directed by hands-on leadership.", icon: HardHat }
-    ];
-
-    const ImageBlock = () => (
+const ImageBlock = () => (
         <div className="aspect-square bg-gray-200 rounded-3xl overflow-hidden shadow-2xl relative group h-full">
             <Image
                 src="/Work Photos/electrical installation job somerset west.webp"
@@ -30,6 +22,16 @@ export default function Trust() {
         </div>
     );
 
+export default function Trust() {
+    const points = [
+        { title: "Founded 1994", desc: "Decades of trusted engineering experience.", icon: ShieldCheck },
+        { title: "Local to Helderberg", desc: "Based in Somerset West, serving the broader Cape Town area.", icon: CheckCircle2 },
+        { title: "Fully Compliant", desc: "COC issued where applicable for complete peace of mind.", icon: FileBadge },
+        { title: "Owner-Led", desc: "Installs and complex projects directed by hands-on leadership.", icon: HardHat }
+    ];
+
+
+
     return (
         <section className="bg-gray-50 py-24 px-4 border-b border-gray-100">
             <div className="container mx-auto grid md:grid-cols-2 gap-12 lg:gap-20 items-stretch">
@@ -46,7 +48,7 @@ export default function Trust() {
 
                         <p className="text-xl text-gray-600 leading-relaxed font-medium">
                             Since our beginnings in Pretoria in 1994, to our move to Helderberg in 2006,
-                            we've built our reputation on doing the job right the first time.
+                            we&apos;ve built our reputation on doing the job right the first time.
                         </p>
                     </div>
 

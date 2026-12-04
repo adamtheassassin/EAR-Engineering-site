@@ -27,6 +27,7 @@ export const metadata: Metadata = {
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "Electrician",
+  "@id": "https://earengineering.co.za/#business",
   "name": "EAR Electrical Engineering Electrician Somerset West",
   "image": "https://earengineering.co.za/logo.png",
   "url": "https://earengineering.co.za",
@@ -54,7 +55,7 @@ const localBusinessSchema = {
     }
   ],
   "areaServed": ["Helderberg", "Cape Town", "Somerset West"],
-  "foundingDate": "2008-01-10",
+  "foundingDate": "1994",
   "priceRange": "$$"
 };
 
