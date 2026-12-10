@@ -11,9 +11,10 @@ interface HeroProps {
     ctaText?: string;
     ctaIcon?: React.ReactNode;
     whatsappLink?: string;
+    phoneFirst?: boolean;
 }
 
-export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engineering.png", ctaText, ctaIcon, whatsappLink, imageAlt = "Professional Engineering Services" }: HeroProps) {
+export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engineering.png", ctaText, ctaIcon, whatsappLink, phoneFirst, imageAlt = "Professional Engineering Services" }: HeroProps) {
     const location = "Helderberg & Cape Town";
 
     return (
@@ -56,7 +57,7 @@ export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engi
                         </p>
 
                         <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6 pt-2 lg:pt-4 w-full sm:w-auto">
-                            <button
+                            {phoneFirst ? <a id="hero-cta" href={CONTACT.phoneLink} className="w-full sm:w-auto px-6 lg:px-8 py-3.5 lg:py-4 bg-[#FFCA08] text-gray-900 rounded-xl font-bold flex items-center justify-center gap-2"><Phone /> Call {CONTACT.phone}</a> : <button
                                 id="hero-cta"
                                 onClick={onOpenModal}
                                 className="w-full sm:w-auto px-6 lg:px-8 py-3.5 lg:py-4 bg-[#FFCA08] hover:bg-[#E5B507] text-gray-900 rounded-xl font-bold text-base lg:text-lg transition-transform transform hover:scale-105 active:scale-95 shadow-xl flex items-center justify-center gap-2 group"
@@ -67,7 +68,7 @@ export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engi
                                 ) : (
                                     <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                                 )}
-                            </button>
+                            </button>}
                             <a
                                 href={whatsappLink ?? CONTACT.whatsappLink}
                                 target="_blank"
@@ -79,7 +80,7 @@ export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engi
                         </div>
 
                         <div className="flex items-center justify-center lg:justify-start gap-2 text-xs lg:text-sm font-medium text-cyan-100">
-                            <ClockAlert className="w-4 h-4 lg:w-5 lg:h-5 text-[#FFCA08] flex-shrink-0" /> We’ll contact you within 1 hour (business hours).
+                            <ClockAlert className="w-4 h-4 lg:w-5 lg:h-5 text-[#FFCA08] flex-shrink-0" /> {phoneFirst ? "Open 24 hours for emergency calls." : "We’ll contact you within 1 hour (business hours)."}
                         </div>
 
                         <div className="hidden lg:grid grid-cols-2 gap-4 mt-5 lg:mt-6 border-t border-cyan-400/30 pt-4 lg:pt-5 w-full">
@@ -97,7 +98,7 @@ export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engi
                             </div>
                             <div className="flex items-start lg:justify-start justify-center gap-2">
                                 <Zap className="w-5 h-5 text-[#FFCA08] flex-shrink-0" />
-                                <span className="text-sm font-medium text-cyan-50">Same-day support</span>
+                                <span className="text-sm font-medium text-cyan-50">{phoneFirst ? "24/7 emergency response" : "Same-day support"}</span>
                             </div>
                         </div>
                     </div>

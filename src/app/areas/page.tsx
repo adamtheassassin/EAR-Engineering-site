@@ -44,7 +44,7 @@ export default function AreasPage() {
                                     <div className="relative h-64 w-full overflow-hidden">
                                         <Image
                                             src={loc.image}
-                                            alt={`${loc.name} service area`}
+                                            alt={loc.imageAlt || `${loc.name} service area`}
                                             fill
                                             className="object-cover transition-transform duration-700 group-hover:scale-110"
                                             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -61,7 +61,7 @@ export default function AreasPage() {
                                             <h2 className="text-2xl font-bold text-gray-900 group-hover:text-[#015CAB] transition-colors">{loc.name}</h2>
                                         </div>
                                         <p className="text-gray-600 mb-8 flex-1 leading-relaxed">{loc.description}</p>
-                                        {["somerset-west", "strand", "gordons-bay", "stellenbosch", "franschhoek", "paarl", "durbanville", "cape-town"].includes(loc.id) && (
+                                        {["somerset-west", "strand", "gordons-bay", "stellenbosch", "franschhoek", "paarl", "durbanville", "cape-town", "bellville"].includes(loc.id) && (
                                             <Link 
                                                 href={`/areas/${loc.id}`}
                                                 className="inline-flex items-center justify-center w-full py-3.5 px-4 bg-gray-50 hover:bg-[#015CAB] hover:text-white text-[#015CAB] font-bold rounded-xl transition-all duration-300 border border-gray-100"

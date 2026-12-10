@@ -40,6 +40,7 @@ export default function ServicesPage() {
             seeAllHref: "/electrical-services",
             services: [
                 { name: "Electrical Installations", href: "/electrical-services" },
+                { name: "24 Hour Emergency Electrician", href: "/emergency-electrician" },
                 { name: "Heat Pump Installation", href: "/heat-pump-installation" },
                 { name: "DB Board Upgrades & Repairs", href: "/db-board-upgrades-and-repairs" },
                 { name: "COC Certificates", href: "/coc" },

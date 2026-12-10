@@ -132,7 +132,7 @@ export default function DBBoardUpgradesPage() {
                             <div className="bg-[#015CAB] p-8 rounded-2xl shadow-xl flex flex-col items-center md:items-start text-center md:text-left border border-[#01418A]">
                                 <h3 className="text-xl font-extrabold text-white mb-4">Risks of Cheap Components</h3>
                                 <p className="text-blue-50 font-medium leading-relaxed mb-4">
-                                    Newer properties can also have issues. A board that was undersized for the property, fitted with cheap components, or installed without proper compliance can cause the same problems as a decades-old analogue board. Left too long, faulty breakers are a serious fire risk.
+                                    Newer properties can also have issues. A board that was undersized for the property, fitted with cheap components, or installed without proper compliance can cause the same problems as a decades-old analogue board. Left too long, faulty breakers are a serious fire risk. If you see smoke or fire, leave and contact emergency services. For urgent electrical faults, call our <Link href="/emergency-electrician" className="text-[#015CAB] underline font-bold">24 hour emergency electrician</Link> once you are safe.
                                 </p>
                             </div>
                         </div>

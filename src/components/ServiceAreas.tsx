@@ -4,6 +4,7 @@ import { FaMountain, FaWater, FaAnchor, FaTree, FaTrainTram, FaMonument, FaHouse
 import { IconType } from "react-icons";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 export type LocationData = {
     id: string;
@@ -12,6 +13,7 @@ export type LocationData = {
     description: string;
     image: string;
     icon: IconType;
+    imageAlt?: string;
 };
 
 export const locations: LocationData[] = [
@@ -72,6 +74,15 @@ export const locations: LocationData[] = [
         icon: FaHouseChimney
     },
     {
+        id: "bellville",
+        name: "Bellville",
+        subRegion: "NORTHERN SUBURBS",
+        description: "We travel from Somerset West for electrical work, solar and air conditioning at homes and businesses in Bellville.",
+        image: "/Work Photos/somerset_van.png",
+        imageAlt: "EAR Engineering service van parked outdoors",
+        icon: FaHouseChimney
+    },
+    {
         id: "cape-town",
         name: "Cape Town",
         subRegion: "CITY CENTER",
@@ -82,6 +93,7 @@ export const locations: LocationData[] = [
 ];
 
 export default function ServiceAreas() {
+    const visibleLocations = usePathname() === "/electricians-western-cape" ? locations.filter(loc => loc.id !== "bellville") : locations;
     const [activeLocation, setActiveLocation] = useState<LocationData>(locations[0]);
 
     return (
@@ -101,8 +113,8 @@ export default function ServiceAreas() {
  
                         {/* MOBILE GRID ONLY (2x4) */}
                         <div className="grid grid-cols-2 gap-3 md:hidden">
-                            {locations.map((loc) => {
-                                const isLinkable = ["somerset-west", "stellenbosch", "strand", "gordons-bay", "franschhoek", "paarl", "durbanville", "cape-town"].includes(loc.id);
+                            {visibleLocations.map((loc) => {
+                                const isLinkable = ["somerset-west", "stellenbosch", "strand", "gordons-bay", "franschhoek", "paarl", "durbanville", "cape-town", "bellville"].includes(loc.id);
                                 const content = (
                                     <div className="bg-white rounded-xl border border-gray-100 p-4 shadow-sm flex flex-col items-center text-center justify-center gap-2 h-full">
                                         <div className="p-2.5 rounded-lg bg-[#e6f0f9] text-[#015CAB] flex-shrink-0">
@@ -129,7 +141,7 @@ export default function ServiceAreas() {
  
                         {/* DESKTOP LIST ONLY (md+) */}
                         <div className="hidden md:grid grid-cols-2 gap-3 auto-rows-max content-start">
-                            {locations.map((loc) => {
+                            {visibleLocations.map((loc) => {
                                 const isActive = activeLocation.id === loc.id;
                                 return (
                                     <button
@@ -175,7 +187,7 @@ export default function ServiceAreas() {
                         <div className="relative w-full h-[500px] lg:h-[600px] rounded-[2rem] overflow-hidden shadow-2xl bg-white border border-gray-100 group">
                             <Image
                                 src={activeLocation.image}
-                                alt={`${activeLocation.name} service area`}
+                                alt={activeLocation.imageAlt || `${activeLocation.name} service area`}
                                 fill
                                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 800px"
                                 className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -190,7 +202,7 @@ export default function ServiceAreas() {
                                 <p className="text-gray-600 text-base leading-relaxed">
                                     {activeLocation.description}
                                 </p>
-                                {["somerset-west", "stellenbosch", "strand", "gordons-bay", "franschhoek", "paarl", "durbanville", "cape-town"].includes(activeLocation.id) && (
+                                {["somerset-west", "stellenbosch", "strand", "gordons-bay", "franschhoek", "paarl", "durbanville", "cape-town", "bellville"].includes(activeLocation.id) && (
                                     <Link
                                         href={`/areas/${activeLocation.id}`}
                                         className="inline-flex items-center gap-2 mt-4 text-[#015CAB] hover:text-[#013f75] font-extrabold transition-colors"
