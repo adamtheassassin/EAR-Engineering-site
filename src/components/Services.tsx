@@ -1,11 +1,13 @@
 import { FaBolt as Zap, FaWind as Wind, FaSun as Sun, FaChevronRight } from "react-icons/fa6";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 interface ServicesProps {
     onOpenModal: (category?: "Electrical" | "Aircon" | "Solar") => void;
 }
 
 export default function Services({ onOpenModal }: ServicesProps) {
+    const includeNewPages = usePathname() !== "/electricians-western-cape";
     const services = [
         {
             title: "Electrical",
@@ -23,6 +25,7 @@ export default function Services({ onOpenModal }: ServicesProps) {
             hoverText: "hover:text-[#015CAB]",
             features: [
                 { name: "Electrical Installations", href: "/electrical-services" },
+                ...(includeNewPages ? [{ name: "24 Hour Emergency Electrician", href: "/emergency-electrician" }] : []),
                 { name: "Heat Pump Installation", href: "/heat-pump-installation" },
                 { name: "DB Board Upgrades & Repairs", href: "/db-board-upgrades-and-repairs" },
                 { name: "COC Certificates", href: "/coc" },

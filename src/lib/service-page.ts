@@ -21,6 +21,8 @@ export type ServicePageData = {
     related: ServiceLink[];
     faqs: { q: string; a: string }[];
     closing: string;
+    closingTitle?: string;
+    emergency?: boolean;
 };
 
 export function serviceMetadata(data: ServicePageData): Metadata {
@@ -32,7 +34,7 @@ export function serviceMetadata(data: ServicePageData): Metadata {
 }
 
 export function serviceSchema(data: ServicePageData) {
-    const areaServed = ["Helderberg", "Cape Town", "Somerset West", "Strand", "Gordon's Bay", "Stellenbosch", "Paarl", "Franschhoek", "Durbanville"];
+    const areaServed = ["Helderberg", "Cape Town", "Somerset West", "Strand", "Gordon's Bay", "Stellenbosch", "Paarl", "Franschhoek", "Durbanville", "Bellville"];
     return {
         "@context": "https://schema.org",
         "@graph": [

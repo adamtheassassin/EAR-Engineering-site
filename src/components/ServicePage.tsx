@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FaArrowRight, FaBolt, FaCircleCheck, FaDroplet, FaHouse, FaSun, FaWhatsapp } from "react-icons/fa6";
+import { FaArrowRight, FaBolt, FaCircleCheck, FaDroplet, FaHouse, FaSun, FaWhatsapp, FaFireFlameCurved, FaPlugCircleExclamation, FaCloudBolt, FaTriangleExclamation } from "react-icons/fa6";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Footer from "@/components/Footer";
@@ -15,6 +15,7 @@ import type { ServicePageData } from "@/lib/service-page";
 const heading = "text-3xl md:text-5xl font-extrabold tracking-tight text-gray-900 mb-6";
 const paragraph = "text-gray-600 text-lg leading-relaxed font-medium";
 const icons = [FaDroplet, FaSun, FaHouse, FaBolt];
+const emergencyIcons = [FaBolt, FaFireFlameCurved, FaTriangleExclamation, FaPlugCircleExclamation, FaCloudBolt, FaBolt];
 
 export default function ServicePage({ data }: { data: ServicePageData }) {
     const [open, setOpen] = useState(false);
@@ -22,13 +23,14 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
     const whatsapp = getWhatsAppLink(data.name);
 
     function quoteButton() {
+        if (data.emergency) return <a href={CONTACT.phoneLink} className="inline-flex items-center justify-center gap-3 rounded-xl bg-[#FFCA08] hover:bg-[#E5B507] px-8 py-4 font-bold text-gray-900 shadow-lg transition">Call {CONTACT.phone} <FaArrowRight /></a>;
         return <button onClick={showQuote} className="inline-flex items-center justify-center gap-3 rounded-xl bg-[#FFCA08] hover:bg-[#E5B507] px-8 py-4 font-bold text-gray-900 shadow-lg transition">Get a Free Estimate <FaArrowRight /></button>;
     }
 
     return <>
         <Header onOpenModal={showQuote} />
         <main className="flex-1">
-            <Hero onOpenModal={showQuote} title={data.h1} subtitle={data.intro} image={data.hero.src} imageAlt={data.hero.alt} whatsappLink={whatsapp} ctaText="Get a Free Estimate" />
+            <Hero onOpenModal={showQuote} title={data.h1} subtitle={data.intro} image={data.hero.src} imageAlt={data.hero.alt} whatsappLink={whatsapp} phoneFirst={data.emergency} ctaText="Get a Free Estimate" />
             <section className="bg-gray-50 py-16 md:py-24">
                 <div className="container mx-auto px-4 max-w-6xl">
                     <div className="max-w-3xl text-center mx-auto mb-12">
@@ -37,7 +39,8 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
                     </div>
                     <div className="grid md:grid-cols-2 gap-6">
                         {data.overview.cards.map((card, i) => {
-                            const Icon = icons[i % icons.length];
+                            const cardIcons = data.emergency ? emergencyIcons : icons;
+                            const Icon = cardIcons[i % cardIcons.length];
                             return <article key={card.title} className="bg-white border border-gray-100 rounded-2xl shadow-sm p-6 md:p-8">
                                 <span className="inline-flex bg-[#015CAB] rounded-xl p-4 text-white mb-5"><Icon className="w-7 h-7" /></span>
                                 <h3 className="text-2xl font-bold mb-3">{card.title}</h3>
@@ -100,10 +103,10 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
                     {data.local.paragraphs.map(p => <p key={p} className={`${paragraph} mb-4`}>{p}</p>)}
                     <p className={paragraph}>Read more about <Link href={data.local.contextLink.href} className="font-bold text-[#015CAB] underline">{data.local.contextLink.label}</Link> if you would like to know about our other work in the area.</p>
                     <h3 className="text-xl font-bold mt-8 mb-4">We also serve these areas</h3>
-                    <ul className="grid sm:grid-cols-3 gap-3">
+                    <ul className={`grid ${data.emergency ? "sm:grid-cols-2" : "sm:grid-cols-3"} gap-3`}>
                         {data.local.areas.map(link => <li key={link.href}><Link className="flex items-center justify-between gap-2 bg-white rounded-xl border border-gray-200 p-4 text-[#015CAB] font-bold hover:border-[#015CAB]" href={link.href}>{link.label}<FaArrowRight className="shrink-0" /></Link></li>)}
                     </ul>
-                    <h2 className={`${heading} mt-16`}>Other ways we can help you at home</h2>
+                    <h2 className={`${heading} mt-16`}>{data.emergency ? "Other electrical services we offer" : "Other ways we can help you at home"}</h2>
                     <div className="grid md:grid-cols-2 gap-5">
                         {data.related.map(link => <Link key={link.href} href={link.href} className="block bg-white border border-gray-200 rounded-2xl p-6 hover:border-[#015CAB]">
                             <span className="flex items-center justify-between gap-3 text-xl text-[#015CAB] font-bold mb-2">{link.label}<FaArrowRight className="shrink-0" /></span>
@@ -113,7 +116,7 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
                 </div>
             </section>
             <section className="bg-[#015CAB] text-white text-center py-16 px-4">
-                <h2 className="text-3xl md:text-4xl font-extrabold mb-4">Let us help you with your hot water</h2>
+                <h2 className="text-3xl md:text-4xl font-extrabold mb-4">{data.closingTitle || "Let us help you with your hot water"}</h2>
                 <p className="max-w-2xl mx-auto text-lg mb-8">{data.closing}</p>
                 <div className="flex flex-wrap justify-center gap-4">{quoteButton()}<a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#25D366] hover:bg-[#128C7E] font-bold"><FaWhatsapp /> WhatsApp</a></div>
                 <p className="mt-8 font-bold">EAR Electrical Engineering</p>

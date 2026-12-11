@@ -32,6 +32,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = 'https://earengineering.co.za';
 
     return [
+        { url: `${baseUrl}/emergency-electrician`, changeFrequency: "monthly", priority: 0.8 },
+        { url: `${baseUrl}/areas/bellville`, changeFrequency: "yearly", priority: 0.7 },
         {
             url: baseUrl,
             lastModified: getFileLastModified(''),

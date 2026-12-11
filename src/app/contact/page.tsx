@@ -278,6 +278,7 @@ export default function ContactPage() {
                                 { name: "Franschhoek", id: "franschhoek" },
                                 { name: "Paarl", id: "paarl" },
                                 { name: "Durbanville", id: "durbanville" },
+                                { name: "Bellville", id: "bellville" },
                                 { name: "Cape Town", id: "cape-town" },
                             ].map((area) => (
                                 <Link
