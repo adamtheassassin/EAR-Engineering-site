@@ -167,6 +167,11 @@ export const emergencyElectrician: ServicePageData = {
     },
     related: [
         {
+            href: "/gate-motors",
+            label: "Gate motor repairs",
+            description: "If your gate stopped working after a power cut, we can test the battery and its charger.",
+        },
+        {
             href: "/electrical-services",
             label: "Electrical wiring and repairs",
             description:

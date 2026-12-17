@@ -101,6 +101,10 @@ export const areaData: AreaPageData = {
     legacyFaqSchema: true,
     related: [
         {
+            href: "/areas/brackenfell",
+            label: "Electrician in Brackenfell",
+        },
+        {
             href: "/areas/bellville",
             label: "Electrical services in Bellville",
         },

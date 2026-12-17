@@ -196,6 +196,10 @@ export const areaData: AreaPageData = {
     },
     related: [
         {
+            href: "/areas/brackenfell",
+            label: "Electrician in Brackenfell",
+        },
+        {
             href: "/areas/durbanville",
             label: "Work in nearby Durbanville",
             description: "Durbanville lies north of Bellville. Read about our electrical and solar work there.",

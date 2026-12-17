@@ -25,7 +25,10 @@ export default function Services({ onOpenModal }: ServicesProps) {
             hoverText: "hover:text-[#015CAB]",
             features: [
                 { name: "Electrical Installations", href: "/electrical-services" },
-                ...(includeNewPages ? [{ name: "24 Hour Emergency Electrician", href: "/emergency-electrician" }] : []),
+                ...(includeNewPages ? [
+                    { name: "24 Hour Emergency Electrician", href: "/emergency-electrician" },
+                    { name: "Gate Motor Installation and Repairs", href: "/gate-motors" },
+                ] : []),
                 { name: "Heat Pump Installation", href: "/heat-pump-installation" },
                 { name: "DB Board Upgrades & Repairs", href: "/db-board-upgrades-and-repairs" },
                 { name: "COC Certificates", href: "/coc" },

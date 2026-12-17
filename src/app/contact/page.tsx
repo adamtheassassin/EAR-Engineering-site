@@ -279,6 +279,7 @@ export default function ContactPage() {
                                 { name: "Paarl", id: "paarl" },
                                 { name: "Durbanville", id: "durbanville" },
                                 { name: "Bellville", id: "bellville" },
+                                { name: "Brackenfell", id: "brackenfell" },
                                 { name: "Cape Town", id: "cape-town" },
                             ].map((area) => (
                                 <Link

@@ -11,13 +11,13 @@ export type ServicePageData = {
     intro: string;
     category: "Solar" | "Electrical";
     hero: { src: string; alt: string };
-    overview: { title: string; intro: string; cards: ServiceCard[] };
+    overview: { iconSet?: "electrical"; title: string; intro: string; cards: ServiceCard[] };
     photo: { src: string; alt: string; caption: string; title: string; paragraphs: string[] };
     steps: ServiceCard[];
     checklist: { title: string; intro: string; items: ServiceCard[] };
     cta: { title: string; text: string };
     comparison: { title: string; headings: [string, string]; rows: [string, string][] };
-    local: { title: string; paragraphs: string[]; contextLink: ServiceLink; areas: ServiceLink[] };
+    local: { title: string; paragraphs: (string | (string | ServiceLink)[])[]; contextLink: ServiceLink; areas: ServiceLink[] };
     related: ServiceLink[];
     faqs: { q: string; a: string }[];
     closing: string;
@@ -33,8 +33,8 @@ export function serviceMetadata(data: ServicePageData): Metadata {
     };
 }
 
-export function serviceSchema(data: ServicePageData) {
-    const areaServed = ["Helderberg", "Cape Town", "Somerset West", "Strand", "Gordon's Bay", "Stellenbosch", "Paarl", "Franschhoek", "Durbanville", "Bellville"];
+export function serviceSchema(data: ServicePageData, additionalAreas: string[] = []) {
+    const areaServed = ["Helderberg", "Cape Town", "Somerset West", "Strand", "Gordon's Bay", "Stellenbosch", "Paarl", "Franschhoek", "Durbanville", "Bellville", ...additionalAreas];
     return {
         "@context": "https://schema.org",
         "@graph": [

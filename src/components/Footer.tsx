@@ -1,9 +1,13 @@
+"use client";
+
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { FaLocationDot as MapPin, FaPhone as Phone, FaEnvelope as Mail, FaClock as Clock, FaFacebook } from "react-icons/fa6";
 import { CONTACT } from "@/lib/constants";
 
 export default function Footer() {
+    const includeNewPages = usePathname() !== "/electricians-western-cape";
     return (
         <footer className="bg-white text-gray-600 py-16 border-t border-gray-200 pb-28 md:pb-8 flex flex-col">
             <div className="container mx-auto px-4 grid md:grid-cols-12 gap-8 lg:gap-12 flex-grow">
@@ -21,6 +25,7 @@ export default function Footer() {
                         <strong>EAR Electrical Engineering Electrician Somerset West</strong> - Project-managed electrical, aircon & solar in Helderberg + Cape Town. Since 1994. Quality installations, zero guesswork.
                     </p>
                     <ul className="space-y-2 text-sm font-semibold text-[#015CAB]">
+                        {includeNewPages && <li><Link href="/gate-motors" className="hover:underline">Gate motor installation and repairs</Link></li>}
                         <li><Link href="/solar-geyser" className="hover:underline">Solar geysers</Link></li>
                         <li><Link href="/heat-pump-installation" className="hover:underline">Heat pumps for hot water</Link></li>
                     </ul>
