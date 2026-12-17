@@ -126,6 +126,9 @@ export default function SolarInverterInstallationPage() {
                                 <p className="text-gray-700 font-medium leading-relaxed">
                                     Replacing an ageing or underperforming inverter is often one of the most cost-effective ways to improve the output and reliability of an <Link href="/solar-repair-maintenance" className="text-[#015CAB] underline hover:text-[#013f75] font-bold">existing solar system</Link> without replacing the panels themselves.
                                 </p>
+                                <p className="text-gray-700 font-medium leading-relaxed mt-4">
+                                    If you need access during load shedding, ask us to check how your <Link href="/gate-motors" className="text-[#015CAB] underline hover:text-[#013f75] font-bold">gate motor and its backup battery</Link> work with your inverter.
+                                </p>
                             </div>
                             <div className="relative h-[450px] w-full rounded-3xl overflow-hidden shadow-2xl border border-gray-100">
                                 <Image

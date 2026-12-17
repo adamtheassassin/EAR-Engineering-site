@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FaArrowRight, FaBolt, FaCircleCheck, FaDroplet, FaHouse, FaSun, FaWhatsapp, FaFireFlameCurved, FaPlugCircleExclamation, FaCloudBolt, FaTriangleExclamation } from "react-icons/fa6";
+import { FaArrowRight, FaBolt, FaCircleCheck, FaDroplet, FaHouse, FaSun, FaWhatsapp, FaFireFlameCurved, FaPlugCircleExclamation, FaCloudBolt, FaTriangleExclamation, FaScrewdriverWrench, FaCarBattery } from "react-icons/fa6";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Footer from "@/components/Footer";
@@ -15,6 +15,7 @@ import type { ServicePageData } from "@/lib/service-page";
 const heading = "text-3xl md:text-5xl font-extrabold tracking-tight text-gray-900 mb-6";
 const paragraph = "text-gray-600 text-lg leading-relaxed font-medium";
 const icons = [FaDroplet, FaSun, FaHouse, FaBolt];
+const electricalIcons = [FaHouse, FaScrewdriverWrench, FaBolt, FaCarBattery];
 const emergencyIcons = [FaBolt, FaFireFlameCurved, FaTriangleExclamation, FaPlugCircleExclamation, FaCloudBolt, FaBolt];
 
 export default function ServicePage({ data }: { data: ServicePageData }) {
@@ -39,7 +40,7 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
                     </div>
                     <div className="grid md:grid-cols-2 gap-6">
                         {data.overview.cards.map((card, i) => {
-                            const cardIcons = data.emergency ? emergencyIcons : icons;
+                            const cardIcons = data.emergency ? emergencyIcons : data.overview.iconSet === "electrical" ? electricalIcons : icons;
                             const Icon = cardIcons[i % cardIcons.length];
                             return <article key={card.title} className="bg-white border border-gray-100 rounded-2xl shadow-sm p-6 md:p-8">
                                 <span className="inline-flex bg-[#015CAB] rounded-xl p-4 text-white mb-5"><Icon className="w-7 h-7" /></span>
@@ -100,10 +101,16 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
             <section className="bg-gray-50 py-16 md:py-24">
                 <div className="container mx-auto px-4 max-w-5xl">
                     <h2 className={heading}>{data.local.title}</h2>
-                    {data.local.paragraphs.map(p => <p key={p} className={`${paragraph} mb-4`}>{p}</p>)}
+                    {data.local.paragraphs.map((p, i) => (
+                        <p key={i} className={`${paragraph} mb-4`}>
+                            {typeof p === "string" ? p : p.map(part => typeof part === "string" ? part : (
+                                <Link key={part.href} href={part.href} className="font-bold text-[#015CAB] underline">{part.label}</Link>
+                            ))}
+                        </p>
+                    ))}
                     <p className={paragraph}>Read more about <Link href={data.local.contextLink.href} className="font-bold text-[#015CAB] underline">{data.local.contextLink.label}</Link> if you would like to know about our other work in the area.</p>
                     <h3 className="text-xl font-bold mt-8 mb-4">We also serve these areas</h3>
-                    <ul className={`grid ${data.emergency ? "sm:grid-cols-2" : "sm:grid-cols-3"} gap-3`}>
+                    <ul className={`grid ${data.emergency || data.local.areas.length === 4 ? "sm:grid-cols-2" : "sm:grid-cols-3"} gap-3`}>
                         {data.local.areas.map(link => <li key={link.href}><Link className="flex items-center justify-between gap-2 bg-white rounded-xl border border-gray-200 p-4 text-[#015CAB] font-bold hover:border-[#015CAB]" href={link.href}>{link.label}<FaArrowRight className="shrink-0" /></Link></li>)}
                     </ul>
                     <h2 className={`${heading} mt-16`}>{data.emergency ? "Other electrical services we offer" : "Other ways we can help you at home"}</h2>

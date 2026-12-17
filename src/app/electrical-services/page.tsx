@@ -169,6 +169,7 @@ export default function ElectricalServicesPage() {
                                         </>
                                     )
                                 },
+                                { title: "Gate Motor Installation and Repairs", icon: FaScrewdriverWrench, desc: "We wire new gate motors and find out why a sliding or swing gate stops halfway.", href: "/gate-motors" },
                                 { title: "DB Board Upgrades & Repairs", icon: FaWrench, desc: "An old or overloaded DB board is a common cause of electrical problems. We assess and upgrade your board to handle your current load safely.", href: "/db-board-upgrades-and-repairs" },
                                 { title: "Fault Finding & Emergencies", icon: FaScrewdriverWrench, desc: "If something has stopped working and you don't know why, we'll find the fault and fix it. We offer emergency electrical callouts across the Helderberg and Boland.", href: "/emergency-electrician" },
                                 { title: "Certificate of Compliance (COC)", icon: FaShieldHalved, desc: "A COC is a legal requirement for property transactions. Our registered electricians inspect, repair, and issue the certificate without hassle.", href: "/coc" },
