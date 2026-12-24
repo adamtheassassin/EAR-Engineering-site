@@ -99,6 +99,9 @@ export const areaData: AreaPageData = {
         ],
     },
     legacyFaqSchema: true,
+    related: [
+        { href: "/areas/worcester", label: "Electrician in Worcester" },
+    ],
     services: [
         {
             title: "Installations & Wiring",

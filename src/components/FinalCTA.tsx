@@ -3,9 +3,10 @@ import { CONTACT } from "@/lib/constants";
 
 interface FinalCTAProps {
     onOpenModal: () => void;
+    travelArea?: string;
 }
 
-export default function FinalCTA({ onOpenModal }: FinalCTAProps) {
+export default function FinalCTA({ onOpenModal, travelArea }: FinalCTAProps) {
     return (
         <section className="bg-[#FFCA08] py-20 text-gray-900 border-t border-[#E5B507] relative overflow-hidden">
             <div className="absolute top-0 left-0 w-full h-full opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc4JyBoZWlnaHQ9JzgnPgo8cmVjdCB3aWR0aD0nOCwgaGVpZ2h0PSc4JyBmaWxsPScjZmZmJyBmaWxsLW9wYWNpdHk9JzAuMSIvPgo8cGF0aCBkPSdNMCAwaDhyOHYtOEgweicgZmlsbD0nI2ZmZicgZmlsbC1vcGFjaXR5PScwLjA1Jy8+Cjwvc3ZnPg==')] pointer-events-none filter invert"></div>
@@ -15,7 +16,7 @@ export default function FinalCTA({ onOpenModal }: FinalCTAProps) {
                     Ready to Get Started?
                 </h2>
                 <p className="text-xl md:text-2xl font-bold mb-10 opacity-90">
-                    Professional electrical, aircon & solar in Helderberg + Cape Town.
+                    {travelArea ? `Tell us what you need at your property in ${travelArea}.` : "Professional electrical, aircon & solar in Helderberg + Cape Town."}
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
@@ -31,7 +32,7 @@ export default function FinalCTA({ onOpenModal }: FinalCTAProps) {
                 </div>
 
                 <p className="mt-8 font-semibold text-gray-800 tracking-wide text-sm opacity-90">
-                    * 1-Hour Callbacks during business hours. Call for immediate emergencies.
+                    {travelArea ? "For urgent help, call us any time." : "* 1-Hour Callbacks during business hours. Call for immediate emergencies."}
                 </p>
             </div>
         </section>

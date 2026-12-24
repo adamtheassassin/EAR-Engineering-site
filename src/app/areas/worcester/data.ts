@@ -1,0 +1,185 @@
+import type { AreaPageData } from "@/lib/area-page";
+
+export const areaData: AreaPageData = {
+    slug: "worcester",
+    area: "Worcester",
+    title: "Electrician Worcester | Electrical, Solar & Aircon Services | EAR Engineering Near Me",
+    description: "Need an electrician in Worcester? We travel from Somerset West for repairs and solar installations at homes and farms. Call EAR any time on 076 973 7329.",
+    travelFromBase: true,
+    h1Prefix: "Electrician",
+    intro: "Has the power gone off in your farm workshop while the house still has power? Call EAR Electrical Engineering on 076 973 7329. We travel to Worcester from our Somerset West base and take calls 24 hours a day.",
+    hero: {
+        src: "/Work Photos/solar installation with panels.webp",
+        alt: "Installer kneeling beside rows of solar panels on a metal roof",
+    },
+    photo: {
+        src: "/Work Photos/electrical work.webp",
+        alt: "Electrician on a ladder working inside an open distribution board",
+        title: "Which part of your property has lost power?",
+        paragraphs: [
+            ["On a farm in the Breede River valley, the cable to a workshop can run quite a way from the house. You may have a separate board in the shed with its own set of switches."],
+            ["Tell us where you first noticed the fault. If the tools stopped working while the shed lights stayed on, that gives us a place to start testing."],
+            ["Sometimes the trouble starts after a change outdoors. If someone dug a trench for a water pipe this week, let us know where it runs and keep clear of any exposed cable."],
+            ["We can trace the supply between buildings and show you where the fault lies. Once you know what needs fixing, you can decide how to fit the work into your day."],
+        ],
+    },
+    servicesTitle: "What electrical work do you need in Worcester?",
+    servicesIntro: "You can call us with a fault or get in touch while you are still drawing up plans. A quick chat before you order equipment can save you the cost of changing the wiring later.",
+    services: [
+        {
+            title: "You are fitting out a workshop",
+            desc: "Show us where the benches will go and where you need space to move timber or tools. We can put plug points within reach so leads stay out of the walkway.",
+            icon: "FaWrench",
+            link: "/electrical-services",
+            label: "Explore our electrical services",
+        },
+        {
+            title: "The kitchen trips at breakfast",
+            desc: "At a guesthouse, several appliances may come on together as you start cooking. We test the circuits at the distribution board and check how much power each appliance draws before we suggest a repair.",
+            icon: "FaBoltLightning",
+            link: "/db-board-upgrades-and-repairs",
+            label: "See how we handle DB board upgrades and repairs",
+        },
+        {
+            title: "You need a certificate for a sale",
+            desc: "If you added a flat or changed the wiring in an outbuilding, have the plans handy. We can go through what the inspection covers and explain any work needed for an electrical Certificate of Compliance.",
+            icon: "FaShieldHalved",
+            link: "/coc",
+            label: "Book your COC inspection",
+        },
+        {
+            title: "You hear crackling at the board",
+            desc: "Keep everyone away from the board and call us from a safe place. If you see smoke or fire, get everyone out and call the fire brigade first.",
+            icon: "FaScrewdriverWrench",
+            link: "/emergency-electrician",
+            label: "Contact an emergency electrician",
+        },
+        {
+            title: "The entrance gate stops halfway",
+            desc: "Does it stop at the same spot each time or only after a power cut? We can check the track and test the supply to the motor to see why the gate sticks.",
+            icon: "FaCarBattery",
+            link: "/gate-motors",
+            label: "Get help with gate motors",
+        },
+        {
+            title: "You need to keep machinery running",
+            desc: "A motor can draw much more power when it starts than it uses once it gets going. We check which machines start together so you can choose a generator that can cope with that demand.",
+            icon: "FaHandshake",
+            link: "/generator-installation",
+            label: "Plan your generator installation",
+        },
+    ],
+    neighborhoodsTitle: "Where in Worcester will we be working?",
+    neighborhoodsIntro: "The N1 runs through Worcester, with farms and wine estates spread out around town. For a job outside the town centre, it helps to know which road you turn off to reach the property.",
+    neighborhoods: [
+        { name: "In the town centre", desc: "If you run a shop with a flat upstairs, tell us which floor has the fault. We may need to arrange access with both occupants to trace a shared supply." },
+        { name: "At a guesthouse", desc: "Let us know when guests check out. We can discuss which rooms to set aside for tests so you know what you can offer the next guests." },
+        { name: "On a wine estate", desc: "If a tasting room shares a supply with the cellar, tell us when you expect visitors. We can work out which tests need the power off before you take bookings." },
+        { name: "At a light industrial unit", desc: "Before you move a machine into a rented unit, send a photo of the plate that shows its power needs. We can check whether the unit has the right supply." },
+    ],
+    panels: [
+        {
+            title: "Would solar power suit your farm?",
+            paragraphs: [
+                ["Start with the time of year you use the most electricity. A bill for a quiet month can give quite a different picture from one that covers harvest time."],
+                ["If much of the work happens during the day, we can compare those hours with the sun on your shed roof. That helps us work out how much of the power you could use as the panels produce it."],
+            ],
+        },
+        {
+            title: "How long do you need battery backup?",
+            paragraphs: [
+                ["At a guesthouse you may need the office computer for an hour to check guests in, while the WiFi needs to run well into the evening."],
+                ["Give us the hours for each item. We use those figures to size the battery and check which plug points should draw power from the inverter."],
+            ],
+        },
+        {
+            title: "Does the aircon cool the whole room?",
+            paragraphs: [
+                ["If guests feel cold near the unit while the far end of the room stays warm, show us where the beds stand. A high cupboard may block the flow of air across the room."],
+                ["We can check the air flow on an existing unit. For a new one, we look at the size of the windows and how much afternoon sun comes in before we suggest a spot."],
+            ],
+        },
+        {
+            title: "When do you run short of hot water?",
+            paragraphs: [
+                ["A cottage that stands empty during the week can use most of its hot water on a Saturday morning. Tell us how many people might shower one after the other."],
+                ["We can work out how much water you need to store and how soon it needs to heat up again. That gives you a way to compare a solar geyser with a heat pump."],
+            ],
+        },
+    ],
+    steps: [
+        { title: "Tell us about the job", desc: "Call with the address and a few words about what happened. For a new installation, tell us when the building will be ready for wiring." },
+        { title: "Agree on the visit", desc: "We discuss travel to your property and what the visit will cost. You can then choose a time with us and arrange for someone to meet us." },
+        { title: "Walk us through the site", desc: "Point out the equipment you depend on. We will agree with you when it can be switched off so we can test the supply." },
+        { title: "Go over the quote", desc: "We explain what we found and what the repair will cost. Once you approve the quote, we can arrange the work and test it afterwards." },
+    ],
+    cta: {
+        title: "Can we help you plan a job in Worcester?",
+        text: "Send us your plans for a quote or call 076 973 7329 if a fault has brought work to a stop.",
+    },
+    checklist: [
+        { title: "Who has the keys?", desc: "If the main board sits in a locked store, check who can open it on the day of the visit." },
+        { title: "What other supplies are on site?", desc: "Tell us about any solar or backup system. Some wires may still carry power even when the mains supply is off." },
+        { title: "What does the display say?", desc: "If a fault code is already visible from a safe spot, write it down for us. Leave the covers in place." },
+        { title: "Who should get the quote?", desc: "For a farm owned by a company, send the billing name and the contact details of the person who approves repairs." },
+    ],
+    directions: {
+        title: "We come to you in the Breede River valley",
+        intro: "The map shows our base at 60 Abelia St, Somerset West, Cape Town, 7130. When you send us a pin for your Worcester property, please mark the entrance we should use.",
+        items: [
+            { title: "Coming into Worcester on the N1", desc: "If your business faces the highway, give us the name of the street that leads to the delivery gate." },
+            { title: "On the Rawsonville side of town", desc: "A farm name can cover several entrances. Tell us what is written on the sign at your turnoff." },
+            { title: "On the road towards Robertson", desc: "If you share a gravel road with other farms, include directions for the last fork in the road." },
+            { title: "In the direction of De Doorns or Touws River", desc: "For a property beyond Worcester, send the exact location so we can confirm whether we can make the trip." },
+        ],
+    },
+    faqs: [
+        { q: "Can I book a visit to a farm outside Worcester?", a: "Yes, call with the farm location so we can check the route. Mention any limits on vehicle access, especially if the last stretch of road gets muddy after rain." },
+        { q: "What if the power is off along our whole street?", a: "Report the outage to your electricity supplier. If your neighbours get power back and your house stays dark, call us to check the supply at your home." },
+        { q: "Can you check a house while I am away?", a: "Yes, a caretaker or letting agent can meet us in Worcester. Please let them know which rooms we need to see and give us a number where we can reach you." },
+        { q: "Can I use my existing generator at the farmhouse?", a: "Send the model details and tell us how you use it now. We can check its capacity and quote for a changeover switch that keeps the generator supply separate from the mains." },
+        { q: "Could I put panels on a shed instead of the house?", a: "Possibly. We need to look at the roof and measure the cable route back to the building where you want to use the power. The length of that run affects the cost." },
+        { q: "Can you check why a geyser only heats up at night?", a: "Yes. If you have a timer, tell us when you usually find the water hot. We can check whether the timer switches the geyser on at the hours you chose." },
+        { q: "Should I buy an aircon before I call?", a: "You can ask us to check the room first. We can also look at where the outdoor unit would go so you know how much pipework the job will need." },
+        { q: "Can you quote for work in stages?", a: "Yes. If you plan to open one part of a building before the rest, show us the order you have in mind. We can discuss which cables need to go in before the walls close up." },
+    ],
+    related: [
+        { href: "/solar-installation", label: "Solar installation", description: "See how we plan a roof layout around shade." },
+        { href: "/inverter-installation", label: "Inverter and battery backup", description: "Find out what you can keep running overnight." },
+        { href: "/ac-installation", label: "Aircon installation", description: "Choose a unit for a bedroom or a larger guest area." },
+        { href: "/ac-repair", label: "Aircon repairs", description: "Get help with a unit that runs without cooling." },
+        { href: "/solar-geyser", label: "Solar geysers", description: "See how you can use the sun to heat your water." },
+        { href: "/heat-pump-installation", label: "Heat pump installation", description: "Check where an outdoor unit could fit." },
+    ],
+    schema: {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Electrician",
+                "@id": "https://earengineering.co.za/#business",
+                name: "EAR Electrical Engineering",
+                url: "https://earengineering.co.za",
+                telephone: "076 973 7329",
+                email: "info@earengineering.co.za",
+                foundingDate: "1994",
+                openingHours: "Mo-Su 00:00-23:59",
+                address: {
+                    "@type": "PostalAddress",
+                    streetAddress: "60 Abelia St, Somerset West",
+                    addressLocality: "Cape Town",
+                    addressRegion: "Western Cape",
+                    postalCode: "7130",
+                    addressCountry: "ZA",
+                },
+                areaServed: "Worcester",
+            },
+            {
+                "@type": "Service",
+                name: "Electrical services in Worcester",
+                url: "https://earengineering.co.za/areas/worcester",
+                provider: { "@id": "https://earengineering.co.za/#business" },
+                areaServed: "Worcester",
+            },
+        ],
+    },
+};

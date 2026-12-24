@@ -100,6 +100,7 @@ export const areaData: AreaPageData = {
     },
     legacyFaqSchema: true,
     related: [
+        { href: "/areas/kraaifontein", label: "Electrician in Kraaifontein" },
         {
             href: "/areas/brackenfell",
             label: "Electrician in Brackenfell",

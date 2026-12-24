@@ -92,6 +92,24 @@ export const locations: LocationData[] = [
         icon: FaHouseChimney
     },
     {
+        id: "kraaifontein",
+        name: "Kraaifontein",
+        subRegion: "NORTHERN SUBURBS",
+        description: "We visit homes and businesses in Kraaifontein to trace power faults and fit new circuits.",
+        image: "/Work Photos/electrical installation job somerset west.webp",
+        imageAlt: "Team working with cables outside a building",
+        icon: FaHouseChimney
+    },
+    {
+        id: "worcester",
+        name: "Worcester",
+        subRegion: "BREEDE RIVER VALLEY",
+        description: "We travel from Somerset West for electrical work in Worcester and on surrounding farms.",
+        image: "/Work Photos/solar installation with panels.webp",
+        imageAlt: "Installer beside solar panels on a metal roof",
+        icon: FaMountain
+    },
+    {
         id: "cape-town",
         name: "Cape Town",
         subRegion: "CITY CENTER",
@@ -102,7 +120,7 @@ export const locations: LocationData[] = [
 ];
 
 export default function ServiceAreas() {
-    const visibleLocations = usePathname() === "/electricians-western-cape" ? locations.filter(loc => loc.id !== "bellville" && loc.id !== "brackenfell") : locations;
+    const visibleLocations = usePathname() === "/electricians-western-cape" ? locations.filter(loc => !["bellville", "brackenfell", "kraaifontein", "worcester"].includes(loc.id)) : locations;
     const [activeLocation, setActiveLocation] = useState<LocationData>(locations[0]);
 
     return (
@@ -123,7 +141,7 @@ export default function ServiceAreas() {
                         {/* MOBILE GRID ONLY (2x4) */}
                         <div className="grid grid-cols-2 gap-3 md:hidden">
                             {visibleLocations.map((loc) => {
-                                const isLinkable = ["somerset-west", "stellenbosch", "strand", "gordons-bay", "franschhoek", "paarl", "durbanville", "cape-town", "bellville", "brackenfell"].includes(loc.id);
+                                const isLinkable = ["somerset-west", "stellenbosch", "strand", "gordons-bay", "franschhoek", "paarl", "durbanville", "cape-town", "bellville", "brackenfell", "kraaifontein", "worcester"].includes(loc.id);
                                 const content = (
                                     <div className="bg-white rounded-xl border border-gray-100 p-4 shadow-sm flex flex-col items-center text-center justify-center gap-2 h-full">
                                         <div className="p-2.5 rounded-lg bg-[#e6f0f9] text-[#015CAB] flex-shrink-0">
@@ -211,7 +229,7 @@ export default function ServiceAreas() {
                                 <p className="text-gray-600 text-base leading-relaxed">
                                     {activeLocation.description}
                                 </p>
-                                {["somerset-west", "stellenbosch", "strand", "gordons-bay", "franschhoek", "paarl", "durbanville", "cape-town", "bellville", "brackenfell"].includes(activeLocation.id) && (
+                                {["somerset-west", "stellenbosch", "strand", "gordons-bay", "franschhoek", "paarl", "durbanville", "cape-town", "bellville", "brackenfell", "kraaifontein", "worcester"].includes(activeLocation.id) && (
                                     <Link
                                         href={`/areas/${activeLocation.id}`}
                                         className="inline-flex items-center gap-2 mt-4 text-[#015CAB] hover:text-[#013f75] font-extrabold transition-colors"

@@ -68,6 +68,7 @@ function Rich({ text, light = false }: { text: RichText; light?: boolean }) {
 export default function AreaPage({ data }: { data: AreaPageData }) {
     const [open, setOpen] = useState(false);
     const showQuote = () => setOpen(true);
+    const travelArea = data.travelFromBase ? data.area : undefined;
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
@@ -99,6 +100,7 @@ export default function AreaPage({ data }: { data: AreaPageData }) {
                     subtitle={data.intro}
                     image={data.hero.src}
                     imageAlt={data.hero.alt}
+                    travelArea={travelArea}
                     ctaText="Contact EAR Engineering"
                     ctaIcon={<FaLocationDot className="w-5 h-5" />}
                 />
@@ -316,7 +318,7 @@ export default function AreaPage({ data }: { data: AreaPageData }) {
                         </div>
                     </section>
                 )}
-                <FinalCTA onOpenModal={showQuote} />
+                <FinalCTA onOpenModal={showQuote} travelArea={travelArea} />
                 {!data.legacyFaqSchema && (
                     <div className="text-center py-8">
                         <p className="font-bold">EAR Electrical Engineering</p>

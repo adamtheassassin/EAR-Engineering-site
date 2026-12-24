@@ -187,6 +187,7 @@ export const areaData: AreaPageData = {
         },
     ],
     related: [
+        { href: "/areas/kraaifontein", label: "Electrician in Kraaifontein" },
         { href: "/solar-installation", label: "Solar installation", description: "See how we plan the layout of the panels on your roof." },
         { href: "/inverter-installation", label: "Inverter and battery backup", description: "Find out how we size a system for the hours you need power." },
         { href: "/ac-installation", label: "Aircon installation", description: "Compare options for cooling one room or several rooms." },

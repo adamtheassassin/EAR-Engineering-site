@@ -12,10 +12,11 @@ interface HeroProps {
     ctaIcon?: React.ReactNode;
     whatsappLink?: string;
     phoneFirst?: boolean;
+    travelArea?: string;
 }
 
-export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engineering.png", ctaText, ctaIcon, whatsappLink, phoneFirst, imageAlt = "Professional Engineering Services" }: HeroProps) {
-    const location = "Helderberg & Cape Town";
+export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engineering.png", ctaText, ctaIcon, whatsappLink, phoneFirst, travelArea, imageAlt = "Professional Engineering Services" }: HeroProps) {
+    const location = travelArea ?? "Helderberg & Cape Town";
 
     return (
         <section className="relative overflow-hidden bg-[#015CAB] text-white lg:min-h-[calc(85vh-5rem)] flex items-start lg:items-center pt-10 pb-12 lg:pt-12 lg:pb-16 xl:pt-16 xl:pb-20">
@@ -80,7 +81,7 @@ export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engi
                         </div>
 
                         <div className="flex items-center justify-center lg:justify-start gap-2 text-xs lg:text-sm font-medium text-cyan-100">
-                            <ClockAlert className="w-4 h-4 lg:w-5 lg:h-5 text-[#FFCA08] flex-shrink-0" /> {phoneFirst ? "Open 24 hours for emergency calls." : "We’ll contact you within 1 hour (business hours)."}
+                            <ClockAlert className="w-4 h-4 lg:w-5 lg:h-5 text-[#FFCA08] flex-shrink-0" /> {phoneFirst || travelArea ? "Open 24 hours for emergency calls." : "We’ll contact you within 1 hour (business hours)."}
                         </div>
 
                         <div className="hidden lg:grid grid-cols-2 gap-4 mt-5 lg:mt-6 border-t border-cyan-400/30 pt-4 lg:pt-5 w-full">
@@ -98,7 +99,7 @@ export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engi
                             </div>
                             <div className="flex items-start lg:justify-start justify-center gap-2">
                                 <Zap className="w-5 h-5 text-[#FFCA08] flex-shrink-0" />
-                                <span className="text-sm font-medium text-cyan-50">{phoneFirst ? "24/7 emergency response" : "Same-day support"}</span>
+                                <span className="text-sm font-medium text-cyan-50">{travelArea ? "Based in Somerset West" : phoneFirst ? "24/7 emergency response" : "Same-day support"}</span>
                             </div>
                         </div>
                     </div>
@@ -122,8 +123,8 @@ export default function Hero({ onOpenModal, title, subtitle, image = "/hero-engi
                                         <Zap className="w-6 h-6 text-[#015CAB]" />
                                     </div>
                                     <div>
-                                        <p className="text-white font-bold text-lg">Local Experts</p>
-                                        <p className="text-cyan-100 text-sm">Serving Cape Town with precision</p>
+                                        <p className="text-white font-bold text-lg">{travelArea ? "EAR Electrical Engineering" : "Local Experts"}</p>
+                                        <p className="text-cyan-100 text-sm">{travelArea ? `We travel to ${travelArea}` : "Serving Cape Town with precision"}</p>
                                     </div>
                                 </div>
                             </div>

@@ -1,0 +1,187 @@
+import type { AreaPageData } from "@/lib/area-page";
+
+export const areaData: AreaPageData = {
+    slug: "kraaifontein",
+    area: "Kraaifontein",
+    title: "Electrician Kraaifontein | EAR Engineering Near Me",
+    description: "Call EAR Electrical Engineering on 076 973 7329 for an electrician in Kraaifontein. We travel from Somerset West for electrical repairs and new installations.",
+    travelFromBase: true,
+    h1Prefix: "Electrician",
+    intro: "If the plugs in your flat have gone off or you need power in a new room, call EAR Electrical Engineering. We travel to Kraaifontein from our Somerset West base. You can reach us 24 hours a day on 076 973 7329.",
+    hero: {
+        src: "/Work Photos/somerset_van.png",
+        alt: "White van parked on a residential street with mountains behind the houses",
+    },
+    photo: {
+        src: "/Work Photos/electrical installation job somerset west.webp",
+        alt: "Team working with cables and tools beside a building",
+        title: "Are you making room for family in Kraaifontein?",
+        paragraphs: [
+            ["If you are turning the garage into a flat for your parents, it helps to talk through an ordinary morning with them. Will they cook breakfast in the flat while you get the children ready in the main house?"],
+            ["A stove and a geyser can put quite a load on the supply you share. We can check what the board in the house can handle before you buy either one."],
+            ["Once you know where the furniture will go, we can mark out plug points together. That way your parents can reach a socket beside the bed without having to move a heavy headboard."],
+            ["Send us a rough floor plan while the walls are still open. We can quote for the wiring before the builder starts to plaster."],
+        ],
+    },
+    servicesTitle: "How can we help with electrical work in Kraaifontein?",
+    servicesIntro: "For a repair, start with what you noticed at home. You can tell us that the oven goes off halfway through supper even if you have no idea which switch feeds it.",
+    services: [
+        {
+            title: "You have moved the washing machine",
+            desc: "If the cord falls short of the wall plug, tell us where the taps are and which way the door opens. We can check for a safe spot to fit a socket you can reach.",
+            icon: "FaWrench",
+            link: "/electrical-services",
+            label: "See what our electrical services cover",
+        },
+        {
+            title: "The earth leakage keeps tripping",
+            desc: "Does it happen as soon as you switch on the oven or only once it gets hot? The timing helps us work out what to test on the circuit before we look at replacing a switch.",
+            icon: "FaBoltLightning",
+            link: "/db-board-upgrades-and-repairs",
+            label: "Read about DB board repairs and upgrades",
+        },
+        {
+            title: "You are selling your home",
+            desc: "If you have a buyer, let us know when you plan to hand over the keys. Allow time for us to inspect any additions and explain what needs fixing before we issue an electrical Certificate of Compliance.",
+            icon: "FaShieldHalved",
+            link: "/coc",
+            label: "Arrange an electrical COC inspection",
+        },
+        {
+            title: "A plug point smells burnt",
+            desc: "Keep the family away from the socket and leave the plug alone. Call us from a safe place to tell us what you noticed. If there is a fire, get out and call the fire brigade first.",
+            icon: "FaScrewdriverWrench",
+            link: "/emergency-electrician",
+            label: "Call an emergency electrician",
+        },
+        {
+            title: "Your gate only opens some of the time",
+            desc: "If one remote works and another struggles, tell us which one you usually use. If everyone has trouble after an outage, we can test how well the battery holds its charge.",
+            icon: "FaCarBattery",
+            link: "/gate-motors",
+            label: "Find help with gate motors",
+        },
+        {
+            title: "You want backup power for your shop",
+            desc: "Which equipment do you need to finish a sale during a power cut? We can compare the power it draws with the size of generator you have in mind and look for a safe place outdoors to run it.",
+            icon: "FaHandshake",
+            link: "/generator-installation",
+            label: "Discuss a generator installation",
+        },
+    ],
+    neighborhoodsTitle: "Where in Kraaifontein do you need an electrician?",
+    neighborhoodsIntro: "Kraaifontein is in Cape Town’s northern suburbs near Brackenfell. If you are close to the N1 or Old Paarl Road, the name of your neighbourhood helps us find the right turnoff.",
+    neighborhoods: [
+        { name: "Peerless Park", desc: "Please give the full suburb name, such as Peerless Park East. If your flat faces a side street, tell us which entrance leads to your front door." },
+        { name: "Windsor Park", desc: "For a job in a complex, send the unit number and the name on the gate. Check whether security needs our details before we arrive." },
+        { name: "Scottsdene", desc: "If you have lost power in a rented home, let us know who handles repairs. We can speak to the owner about the quote while you show us the fault." },
+        { name: "Wallacedene", desc: "If several homes share an entrance, a pin at the gate helps. Tell us which home has lost power and if the others still have a supply." },
+    ],
+    panels: [
+        {
+            title: "Can solar panels help with your daytime bill?",
+            paragraphs: [
+                ["If everyone leaves home early, most of your electricity use may fall after sunset. Take a look at what runs while you are out and what could move to the middle of the day."],
+                ["For example, you may be able to heat water for the evening while the sun is on the roof. We can use a recent bill to help you weigh up the cost of adding panels."],
+            ],
+        },
+        {
+            title: "Which plugs should run on the inverter?",
+            paragraphs: [
+                ["You may want the plug at your desk to stay on during a work call. Your internet connection might also rely on a small fibre box in the passage."],
+                ["Show us both points so we can trace them back to the board. If a heater shares one of those circuits, we can explain how that could cut the time you get from your battery."],
+            ],
+        },
+        {
+            title: "Where would you like the aircon to go?",
+            paragraphs: [
+                ["In a small bedroom, the only clear wall may face the bed. We can look at where the cool air will blow and where the water will drain outside."],
+                ["If your current unit drips down the wall, tell us how long it runs before you see water. We can check the drain and look for signs of ice inside the unit."],
+            ],
+        },
+        {
+            title: "Would a heat pump or a solar geyser suit your home?",
+            paragraphs: [
+                ["Think about the space outside your house. A heat pump needs room for air to move around it, and you may want it well away from a bedroom window."],
+                ["For a solar geyser, we look at how much sun reaches the roof. We also check how far the hot water has to travel to reach the bathroom you use most."],
+            ],
+        },
+    ],
+    steps: [
+        { title: "Get in touch", desc: "Phone us or send a WhatsApp with your address in Kraaifontein. Let us know if you need help now or want a quote for future work." },
+        { title: "Talk through the visit", desc: "We explain what we need to check and discuss any callout fee with you. We then agree on a time when someone can let us in." },
+        { title: "Show us what happens", desc: "Walk us through the affected rooms. Before we switch off a circuit to test it, we will give you time to save your work." },
+        { title: "Decide on the repair", desc: "We explain the cause and give you a quote. Once you approve the work, we can fix the fault and test the points you use." },
+    ],
+    cta: {
+        title: "Tell us what you need at your Kraaifontein home",
+        text: "Send a photo of the room for an estimate on new work. If you need urgent help, phone 076 973 7329.",
+    },
+    checklist: [
+        { title: "When did you notice the fault?", desc: "If it only happens after rain or when the geyser comes on, mention that when you call. Leave any tripped switch off." },
+        { title: "Has anyone worked on the wall?", desc: "Tell us if you recently put up shelves or fitted new cupboards near a socket that has stopped working." },
+        { title: "Do you have a battery at home?", desc: "Some plugs can stay live during a power cut. Let us know where the inverter is and leave the wiring to us." },
+        { title: "Does anyone rely on power for care?", desc: "Please tell us before we plan a shutdown so you have time to arrange another supply for any medical equipment." },
+    ],
+    directions: {
+        title: "We travel from Somerset West to the northern suburbs",
+        intro: "The map shows EAR Electrical Engineering at 60 Abelia St, Somerset West, Cape Town, 7130. We come to your address for the work, so you can book the visit by phone.",
+        items: [
+            { title: "Near Old Paarl Road", desc: "If your shop faces the main road and access is at the back, send us the name of the road behind the shop." },
+            { title: "Close to the N1", desc: "A pin on the building can put us on the wrong side of the highway. Please mark the entrance on the street you use." },
+            { title: "Towards Durbanville or Kuils River", desc: "Include the suburb with the street name when you book. If you are arranging work for a relative, send their contact number as well." },
+            { title: "Near Brackenfell or Bellville", desc: "If you look after several properties, match each address to the fault at that building so we can plan the visits with you." },
+        ],
+    },
+    faqs: [
+        { q: "Can I call at night if only my flat has lost power?", a: "Yes, we are open 24 hours. Let us know if the house on the same property still has power and if the owner can give us access to the main board." },
+        { q: "Can you fit a plug for a new oven?", a: "Send the model number before you order the oven. Some ovens need a fixed connection, so we will check the instructions and see what your kitchen circuit can handle." },
+        { q: "Can you label the switches in my board?", a: "Yes. We can trace which rooms each switch feeds and mark the board so you can tell which part of the house a switch controls." },
+        { q: "What should I bring to a COC inspection in Kraaifontein?", a: "Have your previous certificate handy if you have one. Any paperwork for changes to the wiring can help us see what work took place since that inspection." },
+        { q: "Can I add another battery to my inverter?", a: "It depends on the equipment you have. Send the model details for both the battery and the inverter so we can check which batteries will work together." },
+        { q: "Can you help if our complex gate stays open?", a: "Yes. Please ask the managing agent or a trustee to contact us about the shared gate. Keep clear of its path as it could move again without warning." },
+        { q: "Can you check an aircon in a rented flat?", a: "Yes. Ask the owner who should approve repairs and let us know how to reach the outdoor unit. We may need access to a balcony in another part of the building." },
+        { q: "Can I book you before the kitchen cupboards go in?", a: "Yes, that is a good time to check the plug positions. Send the cupboard drawing with the width of each appliance so we can spot any socket that a drawer might cover." },
+    ],
+    related: [
+        { href: "/solar-installation", label: "Solar installation", description: "See what we check before fitting panels to your roof." },
+        { href: "/inverter-installation", label: "Inverter and battery backup", description: "Work out how much power your home office needs." },
+        { href: "/ac-installation", label: "Aircon installation", description: "Find a unit that suits the size of your room." },
+        { href: "/ac-repair", label: "Aircon repair", description: "Ask about leaks or a unit that blows warm air." },
+        { href: "/solar-geyser", label: "Solar geysers", description: "Learn how water stays hot after sunset." },
+        { href: "/heat-pump-installation", label: "Heat pump installation", description: "See how a heat pump warms water for your home." },
+        { href: "/areas/brackenfell", label: "Electrician in Brackenfell", description: "Book electrical work at a nearby home or workshop." },
+        { href: "/areas/bellville", label: "Electrician in Bellville", description: "Arrange a visit to your Bellville property." },
+    ],
+    schema: {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Electrician",
+                "@id": "https://earengineering.co.za/#business",
+                name: "EAR Electrical Engineering",
+                url: "https://earengineering.co.za",
+                telephone: "076 973 7329",
+                email: "info@earengineering.co.za",
+                foundingDate: "1994",
+                openingHours: "Mo-Su 00:00-23:59",
+                address: {
+                    "@type": "PostalAddress",
+                    streetAddress: "60 Abelia St, Somerset West",
+                    addressLocality: "Cape Town",
+                    addressRegion: "Western Cape",
+                    postalCode: "7130",
+                    addressCountry: "ZA",
+                },
+                areaServed: "Kraaifontein",
+            },
+            {
+                "@type": "Service",
+                name: "Electrical services in Kraaifontein",
+                url: "https://earengineering.co.za/areas/kraaifontein",
+                provider: { "@id": "https://earengineering.co.za/#business" },
+                areaServed: "Kraaifontein",
+            },
+        ],
+    },
+};
