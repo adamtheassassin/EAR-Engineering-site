@@ -280,6 +280,8 @@ export default function ContactPage() {
                                 { name: "Durbanville", id: "durbanville" },
                                 { name: "Bellville", id: "bellville" },
                                 { name: "Brackenfell", id: "brackenfell" },
+                                { name: "Kraaifontein", id: "kraaifontein" },
+                                { name: "Worcester", id: "worcester" },
                                 { name: "Cape Town", id: "cape-town" },
                             ].map((area) => (
                                 <Link

@@ -34,6 +34,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return [
         { url: `${baseUrl}/gate-motors`, changeFrequency: "monthly", priority: 0.8 },
         { url: `${baseUrl}/areas/brackenfell`, changeFrequency: "yearly", priority: 0.7 },
+        { url: `${baseUrl}/areas/kraaifontein`, changeFrequency: "yearly", priority: 0.7 },
+        { url: `${baseUrl}/areas/worcester`, changeFrequency: "yearly", priority: 0.7 },
         { url: `${baseUrl}/emergency-electrician`, changeFrequency: "monthly", priority: 0.8 },
         { url: `${baseUrl}/areas/bellville`, changeFrequency: "yearly", priority: 0.7 },
         {
