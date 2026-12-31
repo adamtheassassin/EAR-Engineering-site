@@ -100,6 +100,7 @@ export const areaData: AreaPageData = {
     },
     legacyFaqSchema: true,
     related: [
+        { href: "/areas/wellington", label: "Electrician in Wellington" },
         { href: "/areas/worcester", label: "Electrician in Worcester" },
     ],
     services: [

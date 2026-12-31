@@ -15,7 +15,7 @@ export type AreaCard = { title: string; desc: string; icon: AreaIcon; link?: str
 export type AreaPageData = {
     slug: string;
     area: string;
-    travelFromBase?: boolean;
+    travelFromBase?: boolean | string;
     title: string;
     description: string;
     h1Prefix: string;

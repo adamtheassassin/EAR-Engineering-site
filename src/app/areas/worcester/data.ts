@@ -144,6 +144,7 @@ export const areaData: AreaPageData = {
         { q: "Can you quote for work in stages?", a: "Yes. If you plan to open one part of a building before the rest, show us the order you have in mind. We can discuss which cables need to go in before the walls close up." },
     ],
     related: [
+        { href: "/areas/wellington", label: "Electrician in Wellington" },
         { href: "/solar-installation", label: "Solar installation", description: "See how we plan a roof layout around shade." },
         { href: "/inverter-installation", label: "Inverter and battery backup", description: "Find out what you can keep running overnight." },
         { href: "/ac-installation", label: "Aircon installation", description: "Choose a unit for a bedroom or a larger guest area." },
