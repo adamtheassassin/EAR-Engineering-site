@@ -68,7 +68,7 @@ function Rich({ text, light = false }: { text: RichText; light?: boolean }) {
 export default function AreaPage({ data }: { data: AreaPageData }) {
     const [open, setOpen] = useState(false);
     const showQuote = () => setOpen(true);
-    const travelArea = data.travelFromBase ? data.area : undefined;
+    const travelArea = data.travelFromBase === true ? data.area : data.travelFromBase || undefined;
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",

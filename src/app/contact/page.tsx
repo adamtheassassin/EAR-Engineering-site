@@ -282,6 +282,8 @@ export default function ContactPage() {
                                 { name: "Brackenfell", id: "brackenfell" },
                                 { name: "Kraaifontein", id: "kraaifontein" },
                                 { name: "Worcester", id: "worcester" },
+                                { name: "Wellington", id: "wellington" },
+                                { name: "Helderberg", id: "helderberg" },
                                 { name: "Cape Town", id: "cape-town" },
                             ].map((area) => (
                                 <Link

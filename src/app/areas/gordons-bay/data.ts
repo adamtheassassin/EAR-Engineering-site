@@ -183,6 +183,9 @@ export const areaData: AreaPageData = {
             a: "We cover all of Gordon's Bay, including the harbour and Bikini Beach areas, Harbour Island, Gordon's Bay Country Estate, Mountainside, Sunny Cove, Sea View and Temperance Town, among others.",
         },
     ],
+    related: [
+        { href: "/areas/helderberg", label: "Electrical services across the Helderberg" },
+    ],
     schema: {
         "@context": "https://schema.org",
         "@type": "ElectricalContractor",

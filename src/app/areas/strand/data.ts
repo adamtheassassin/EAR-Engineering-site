@@ -182,6 +182,9 @@ export const areaData: AreaPageData = {
             a: "Call us on 076 973 7329 or send us a message. We will set up a visit to your property and give you a clear price once we have seen what the job needs.",
         },
     ],
+    related: [
+        { href: "/areas/helderberg", label: "Electrical services across the Helderberg" },
+    ],
     schema: {
         "@context": "https://schema.org",
         "@type": "ElectricalContractor",
